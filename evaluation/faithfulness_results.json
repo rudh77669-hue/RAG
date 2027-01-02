@@ -1,0 +1,1219 @@
+{
+    "total_questions": 30,
+    "evaluated_questions": 30,
+    "total_claims": 182,
+    "supported_claims": 155,
+    "unsupported_claims": 27,
+    "overall_faithfulness": 85.16,
+    "individual_results": [
+        {
+            "id": 1,
+            "question": "what is python and what are its main features",
+            "total_claims": 7,
+            "supported_claims": 5,
+            "unsupported_claims": 2,
+            "faithfulness_score": 71.43,
+            "claims": [
+                {
+                    "claim": "Python is a programming language that can be used interactively through its interpreter.",
+                    "supported": true,
+                    "reason": "The context describes starting the interpreter and using the primary prompt (>>>), confirming interactive use."
+                },
+                {
+                    "claim": "It supports comments that begin with the hash character (#) and extend to the end of the line.",
+                    "supported": true,
+                    "reason": "Both excerpts from the Python fundamentals document state that comments start with # and extend to the end of the physical line."
+                },
+                {
+                    "claim": "The language provides dynamic typing, with built‑in numeric types such as int and float, and arithmetic operators like + - * / that work directly in the interpreter.",
+                    "supported": false,
+                    "reason": "The context confirms the existence of int and float types and the arithmetic operators, but it does not mention \"dynamic typing\" explicitly."
+                },
+                {
+                    "claim": "Python’s object‑oriented features include classes that bundle data and functionality, support multiple inheritance, method overriding, and calling base‑class methods.",
+                    "supported": true,
+                    "reason": "The classes section describes bundling data and functionality, multiple base classes, method overriding, and calling base‑class methods."
+                },
+                {
+                    "claim": "It also offers a module system that lets you place definitions in separate files and import them into other scripts or the interactive session.",
+                    "supported": true,
+                    "reason": "The modules excerpt explains that a module is a file containing definitions that can be imported into other modules or the main module (including interactive sessions)."
+                },
+                {
+                    "claim": "For flow control, Python includes statements such as if/elif/else, for, and while to direct program execution.",
+                    "supported": true,
+                    "reason": "The control‑flow excerpt lists if, elif, else, and for statements, and earlier mentions the while statement."
+                },
+                {
+                    "claim": "These characteristics—interactive use, simple comment syntax, dynamic typing, built‑in arithmetic, full object‑oriented support, a modular import system, and clear control‑flow statements—are among Python’s main features.",
+                    "supported": false,
+                    "reason": "While most listed characteristics are supported by the context, the claim includes \"dynamic typing,\" which is not explicitly mentioned in the retrieved material."
+                }
+            ]
+        },
+        {
+            "id": 2,
+            "question": "what are python variables and how does variable assignment work in python",
+            "total_claims": 5,
+            "supported_claims": 5,
+            "unsupported_claims": 0,
+            "faithfulness_score": 100,
+            "claims": [
+                {
+                    "claim": "Python variables are simply names that are bound to objects.",
+                    "supported": true,
+                    "reason": "The context states that \"When you assign a list to a variable, the variable refers to the existing list\" and that \"multiple names can be bound to the same object,\" which directly supports the idea that variables are names bound to objects."
+                },
+                {
+                    "claim": "When you assign a value to a name, the name becomes a reference to that existing object rather than a copy of it.",
+                    "supported": true,
+                    "reason": "The context explicitly says \"Simple assignment in Python never copies data. When you assign a list to a variable, the variable refers to the existing list.\""
+                },
+                {
+                    "claim": "Simple assignment never copies data.",
+                    "supported": true,
+                    "reason": "The context contains the sentence \"Simple assignment in Python never copies data.\""
+                },
+                {
+                    "claim": "Multiple variables can refer to the same mutable object, so a change made through one variable is visible through all other variables that reference that object.",
+                    "supported": true,
+                    "reason": "The context explains \"Any changes you make to the list through one variable will be seen through all other variables that refer to it.\""
+                },
+                {
+                    "claim": "This behavior is often described as aliasing.",
+                    "supported": true,
+                    "reason": "The context notes \"Objects have individuality, and multiple names ... can be bound to the same object. This is known as aliasing in other languages.\""
+                }
+            ]
+        },
+        {
+            "id": 3,
+            "question": "what are the different builtin data types available in python explain with examples",
+            "total_claims": 10,
+            "supported_claims": 8,
+            "unsupported_claims": 2,
+            "faithfulness_score": 80.0,
+            "claims": [
+                {
+                    "claim": "Python includes several built‑in compound data types that let you group values together.",
+                    "supported": true,
+                    "reason": "The context states that Python knows a number of compound data types used to group together other values."
+                },
+                {
+                    "claim": "Lists are ordered, mutable sequences written with square brackets.",
+                    "supported": true,
+                    "reason": "The context describes lists as ordered, mutable sequences that are written between square brackets."
+                },
+                {
+                    "claim": "You can add items to a list with list.append().",
+                    "supported": true,
+                    "reason": "The context lists the method list.append(value, /) as a way to add an item to the end of the list."
+                },
+                {
+                    "claim": "Sets are unordered collections with no duplicate elements.",
+                    "supported": true,
+                    "reason": "The context defines a set as an unordered collection with no duplicate elements."
+                },
+                {
+                    "claim": "Sets can be created with curly braces or the set() function; to create an empty set you must use set(), not {}.",
+                    "supported": true,
+                    "reason": "The context explains that sets can be created with curly braces or set(), and that {} creates an empty dictionary, so set() must be used for an empty set."
+                },
+                {
+                    "claim": "Example my_set = {1, 2, 3} or empty_set = set() demonstrates valid set syntax.",
+                    "supported": true,
+                    "reason": "The context confirms that curly braces can be used to create sets and that set() creates an empty set."
+                },
+                {
+                    "claim": "Dictionaries are mappings of keys to values, often called “associative memories.”",
+                    "supported": true,
+                    "reason": "The context describes dictionaries as a useful data type and notes that they are sometimes called “associative memories.”"
+                },
+                {
+                    "claim": "Example my_dict = {'a': 1, 'b': 2} demonstrates valid dictionary literal syntax.",
+                    "supported": false,
+                    "reason": "The context mentions dictionaries but does not provide evidence of the specific literal syntax shown."
+                },
+                {
+                    "claim": "Classes are built into Python and let you bundle data and functionality together.",
+                    "supported": true,
+                    "reason": "The context states that classes provide a means of bundling data and functionality together."
+                },
+                {
+                    "claim": "Example class Point definition (class Point: ...) shows valid class syntax in Python.",
+                    "supported": false,
+                    "reason": "The context describes classes but does not include the specific example code, so the claim is not directly supported."
+                }
+            ]
+        },
+        {
+            "id": 4,
+            "question": "what is the difference between a list and a tuple in python",
+            "total_claims": 7,
+            "supported_claims": 7,
+            "unsupported_claims": 0,
+            "faithfulness_score": 100,
+            "claims": [
+                {
+                    "claim": "Lists are mutable sequence types.",
+                    "supported": true,
+                    "reason": "The context states that lists are a mutable type and, like strings, are sequence types (they can be indexed, sliced, etc.)."
+                },
+                {
+                    "claim": "You can change, add, or remove their elements (e.g., with `list.append()`).",
+                    "supported": true,
+                    "reason": "The context mentions that lists are mutable, you can change their content, and specifically cites `list.append()` for adding items."
+                },
+                {
+                    "claim": "Lists are typically used for collections of homogeneous items that you may need to modify.",
+                    "supported": true,
+                    "reason": "The context notes that lists usually contain items of the same type (homogeneous) and are mutable, implying they are used when modification is needed."
+                },
+                {
+                    "claim": "Tuples are immutable.",
+                    "supported": true,
+                    "reason": "The context explicitly says \"Tuples are immutable\"."
+                },
+                {
+                    "claim": "Once created their contents cannot be changed.",
+                    "supported": true,
+                    "reason": "Because tuples are described as immutable, their contents cannot be altered after creation."
+                },
+                {
+                    "claim": "Tuples are usually employed for heterogeneous collections that are fixed.",
+                    "supported": true,
+                    "reason": "The context states that tuples usually contain a heterogeneous sequence of elements and are immutable (fixed)."
+                },
+                {
+                    "claim": "Tuples are often used for packing/unpacking values.",
+                    "supported": true,
+                    "reason": "The context describes tuple packing (e.g., `t = 12345, 54321, 'hello!'`) and sequence unpacking as common operations with tuples."
+                }
+            ]
+        },
+        {
+            "id": 5,
+            "question": "what is the difference between break continue and pass statements in python",
+            "total_claims": 5,
+            "supported_claims": 4,
+            "unsupported_claims": 1,
+            "faithfulness_score": 80,
+            "claims": [
+                {
+                    "claim": "break stops the loop immediately.",
+                    "supported": true,
+                    "reason": "The context shows a break statement used inside a loop to exit early (e.g., \"if n % x == 0: ... break ...\"), indicating that break stops the loop."
+                },
+                {
+                    "claim": "When a loop ends because of a break, the loop’s else clause is not executed.",
+                    "supported": true,
+                    "reason": "The context explicitly states: \"In either kind of loop, the else clause is not executed if the loop was terminated by a break.\""
+                },
+                {
+                    "claim": "pass does nothing.",
+                    "supported": true,
+                    "reason": "The context defines the pass statement: \"The pass statement does nothing.\""
+                },
+                {
+                    "claim": "pass is used when a syntactically required statement is needed but no action is desired, such as a placeholder for a class, function, or conditional body.",
+                    "supported": true,
+                    "reason": "The context explains that pass can be used \"when a statement is required syntactically but the program requires no action\" and as a placeholder for classes, functions, or conditional bodies."
+                },
+                {
+                    "claim": "The provided documents do not contain information about the continue statement.",
+                    "supported": false,
+                    "reason": "The context excerpts do not mention the continue statement, but there is no explicit evidence confirming its absence; therefore the claim lacks sufficient supporting evidence."
+                }
+            ]
+        },
+        {
+            "id": 6,
+            "question": "what are python functions and what is the difference between parameters and arguments",
+            "total_claims": 4,
+            "supported_claims": 3,
+            "unsupported_claims": 1,
+            "faithfulness_score": 75.0,
+            "claims": [
+                {
+                    "claim": "Python functions are reusable blocks of code defined with `def` that can accept input values.",
+                    "supported": false,
+                    "reason": "The retrieved context shows function definitions using `def` and examples of calls, but it does not explicitly state that functions are reusable blocks of code."
+                },
+                {
+                    "claim": "The names listed in the function definition are parameters, while the values supplied when the function is called are arguments.",
+                    "supported": true,
+                    "reason": "The context includes function definitions (e.g., `def standard_arg(arg):`) and calls (`standard_arg(2)`) that demonstrate the distinction between parameters (names in the definition) and arguments (values passed)."
+                },
+                {
+                    "claim": "For example, in the definition `def standard_arg(arg): …` the name `arg` is a parameter, and a call such as `standard_arg(2)` or `standard_arg(arg=2)` passes the argument `2` to that parameter.",
+                    "supported": true,
+                    "reason": "Page 13 of the context shows the definition `def standard_arg(arg):` and the calls `standard_arg(2)` and `standard_arg(arg=2)`, confirming the claim."
+                },
+                {
+                    "claim": "The same distinction is shown in other examples where calls like `parrot(voltage=1000)` provide arguments for the parameters defined in `def parrot(voltage, state='a stiff', …)`.",
+                    "supported": true,
+                    "reason": "Pages 10 and 13 contain the definition `def parrot(voltage, state='a stiff', ...)` and an example call `parrot(voltage=1000)`, supporting the claim."
+                }
+            ]
+        },
+        {
+            "id": 7,
+            "question": "what is object oriented programming oop in python explain the four main principles of oop",
+            "total_claims": 1,
+            "supported_claims": 0,
+            "unsupported_claims": 1,
+            "faithfulness_score": 0,
+            "claims": [
+                {
+                    "claim": "I don't know based on the provided documents.",
+                    "supported": false,
+                    "reason": "The context does not provide evidence that the documents lack sufficient information to answer; no support for the claim is present."
+                }
+            ]
+        },
+        {
+            "id": 8,
+            "question": "what is exception handling in python and how do try except else and finally blocks work",
+            "total_claims": 10,
+            "supported_claims": 10,
+            "unsupported_claims": 0,
+            "faithfulness_score": 100,
+            "claims": [
+                {
+                    "claim": "Exception handling in Python is the mechanism that lets a program detect and respond to error conditions (exceptions) without crashing.",
+                    "supported": true,
+                    "reason": "The context describes try/except as a way to handle exceptions and prevent the program from crashing, e.g., \"A try statement may have more than one except clause...\" and \"If no handler is found, it is an unhandled exception and execution stops with an error message.\" This supports the claim."
+                },
+                {
+                    "claim": "A try block contains the code that may raise an exception.",
+                    "supported": true,
+                    "reason": "The context states \"The try clause (the statement(s) between the try and except keywords) is executed\" and discusses exceptions occurring during execution of the try clause."
+                },
+                {
+                    "claim": "If an exception occurs, Python looks for an except clause whose exception type matches the raised exception and executes that handler; if no matching handler is found, the exception propagates outward and, if unhandled, stops execution with an error message.",
+                    "supported": true,
+                    "reason": "The context explains matching of exception types to except clauses, propagation to outer try statements, and that an unhandled exception stops execution with an error message."
+                },
+                {
+                    "claim": "A try statement can include multiple except clauses, each handling a different exception type, and only the first matching handler is executed.",
+                    "supported": true,
+                    "reason": "The context notes \"A try statement may have more than one except clause... At most one handler will be executed\" and gives an example where the first matching except clause is triggered."
+                },
+                {
+                    "claim": "An else clause is optional and must follow all except clauses.",
+                    "supported": true,
+                    "reason": "The context explicitly says \"The try … except statement has an optional else clause, which, when present, must follow all except clauses.\""
+                },
+                {
+                    "claim": "The code in the else block runs only when the try block completes without raising any exception, which keeps the protected code separate from code that should run only on successful execution.",
+                    "supported": true,
+                    "reason": "The context describes the else clause as \"useful for code that must be executed if the try clause does not raise an exception.\""
+                },
+                {
+                    "claim": "The provided documents do not contain information about the finally block, so I cannot describe its behavior based on the given sources.",
+                    "supported": true,
+                    "reason": "A review of all retrieved excerpts shows no mention of a finally clause."
+                },
+                {
+                    "claim": "try – executes code that may raise an exception.",
+                    "supported": true,
+                    "reason": "Same as claim 2; the context confirms the purpose of the try clause."
+                },
+                {
+                    "claim": "except – catches and handles specific exceptions.",
+                    "supported": true,
+                    "reason": "The context details how except clauses handle exceptions matching their specified types."
+                },
+                {
+                    "claim": "else – runs when no exception occurs in the try block.",
+                    "supported": true,
+                    "reason": "The context states the else clause runs only when the try clause does not raise an exception."
+                }
+            ]
+        },
+        {
+            "id": 9,
+            "question": "what is machine learning and what are its three main types",
+            "total_claims": 1,
+            "supported_claims": 0,
+            "unsupported_claims": 1,
+            "faithfulness_score": 0,
+            "claims": [
+                {
+                    "claim": "I don't know based on the provided documents.",
+                    "supported": false,
+                    "reason": "The context does not provide evidence confirming that the documents lack the information needed to answer the (unspecified) question, so the claim is unsupported."
+                }
+            ]
+        },
+        {
+            "id": 10,
+            "question": "what is the difference between supervised learning and unsupervised learning explain with examples",
+            "total_claims": 16,
+            "supported_claims": 16,
+            "unsupported_claims": 0,
+            "faithfulness_score": 100,
+            "claims": [
+                {
+                    "claim": "Supervised learning trains a model with human‑annotated labels.",
+                    "supported": true,
+                    "reason": "The context states that fine‑tuning is done in a supervised way using human‑annotated labels."
+                },
+                {
+                    "claim": "Supervised learning learns a direct mapping from inputs to known outputs.",
+                    "supported": true,
+                    "reason": "Supervised learning is described as using labeled data to map inputs to known outputs (e.g., classification, regression)."
+                },
+                {
+                    "claim": "Fine‑tuning a pretrained language model uses labeled data.",
+                    "supported": true,
+                    "reason": "The context explains that after self‑supervised pretraining, the model is fine‑tuned in a supervised way with human‑annotated labels."
+                },
+                {
+                    "claim": "Causal language modeling predicts the next word given previous words.",
+                    "supported": true,
+                    "reason": "The context defines causal language modeling as predicting the next word based on the n previous words."
+                },
+                {
+                    "claim": "Masked language modeling predicts a masked word in a sentence.",
+                    "supported": true,
+                    "reason": "The context defines masked language modeling as predicting a masked word in the sentence."
+                },
+                {
+                    "claim": "Fine‑tuning is done in a supervised manner because target labels are provided by humans.",
+                    "supported": true,
+                    "reason": "The context explicitly states that fine‑tuning uses human‑annotated labels, making it supervised."
+                },
+                {
+                    "claim": "Classification and regression using nearest‑neighbor methods are supervised examples where the training set contains discrete or continuous labels.",
+                    "supported": true,
+                    "reason": "The context describes supervised nearest‑neighbor learning as having classification for discrete labels and regression for continuous labels."
+                },
+                {
+                    "claim": "Unsupervised learning works with unlabeled data and tries to discover underlying structure or patterns.",
+                    "supported": true,
+                    "reason": "The context discusses unsupervised nearest‑neighbors as operating without label information and forming the basis for structure‑discovering methods."
+                },
+                {
+                    "claim": "Unsupervised nearest‑neighbors algorithms find the closest training samples without using any label information.",
+                    "supported": true,
+                    "reason": "The context states that unsupervised nearest‑neighbors find closest samples without using label information."
+                },
+                {
+                    "claim": "Unsupervised nearest‑neighbors serve as basis for manifold learning and spectral clustering.",
+                    "supported": true,
+                    "reason": "The context notes that unsupervised nearest‑neighbors is the foundation of many methods, notably manifold learning and spectral clustering."
+                },
+                {
+                    "claim": "Label propagation uses similarity structure of unlabeled observations to spread existing class labels to unlabeled points.",
+                    "supported": true,
+                    "reason": "The context describes label‑propagation as using the structure of unlabeled observations to propagate class labels."
+                },
+                {
+                    "claim": "Label propagation relies on data’s inherent geometry rather than explicit supervision.",
+                    "supported": true,
+                    "reason": "The context indicates that label propagation leverages the similarity matrix and underlying geometry, not explicit labels."
+                },
+                {
+                    "claim": "Supervised learning needs labeled examples (human‑annotated).",
+                    "supported": true,
+                    "reason": "The context repeatedly mentions that supervised learning uses human‑annotated labels."
+                },
+                {
+                    "claim": "Unsupervised learning uses only raw, unlabeled data.",
+                    "supported": true,
+                    "reason": "The context describes unsupervised methods (e.g., nearest‑neighbors) as operating without label information."
+                },
+                {
+                    "claim": "Supervised learning goal is to learn mapping from inputs to known outputs (classification, regression, fine‑tuning).",
+                    "supported": true,
+                    "reason": "The context links supervised learning to tasks like classification, regression, and fine‑tuning which map inputs to known outputs."
+                },
+                {
+                    "claim": "Unsupervised learning goal is to discover structure, clusters, or relationships in data.",
+                    "supported": true,
+                    "reason": "The context mentions unsupervised methods aim to discover underlying structure, as in manifold learning, spectral clustering, and label propagation."
+                }
+            ]
+        },
+        {
+            "id": 11,
+            "question": "what is overfitting and underfitting in machine learning how can they be prevented",
+            "total_claims": 7,
+            "supported_claims": 4,
+            "unsupported_claims": 3,
+            "faithfulness_score": 57.14,
+            "claims": [
+                {
+                    "claim": "Overfitting occurs when a model obtains a high score on the training data but a low score on validation data, indicating that it has learned patterns that do not generalize to new data (high variance).",
+                    "supported": false,
+                    "reason": "The context states that overfitting is when training score is high and validation score is low, but it does not explicitly link overfitting to high variance."
+                },
+                {
+                    "claim": "Underfitting happens when both the training and validation scores are low, meaning the model is too simple to capture the underlying relationship in the data (high bias).",
+                    "supported": false,
+                    "reason": "The context confirms that low training and low validation scores indicate underfitting, but it does not explicitly associate underfitting with high bias."
+                },
+                {
+                    "claim": "Regularization – applying regularization reduces variance and helps avoid overfitting.",
+                    "supported": false,
+                    "reason": "The retrieved passages discuss regularization effects on training/test error but do not provide a statement that regularization reduces variance."
+                },
+                {
+                    "claim": "More training data – increasing the amount of data can lower variance and mitigate overfitting.",
+                    "supported": true,
+                    "reason": "Page 96 states that using more training data reduces variance, which implies it can help mitigate overfitting."
+                },
+                {
+                    "claim": "Proper hyper‑parameter tuning – use validation curves or grid search to select hyper‑parameters that give the best validation score without over‑optimizing on the validation set.",
+                    "supported": true,
+                    "reason": "Page 97 describes validation curves, grid search, and warns that optimizing on validation scores biases them, supporting the claim."
+                },
+                {
+                    "claim": "Choose appropriate model complexity – for SVMs, select suitable kernel functions and regularization terms to avoid over‑fitting when the number of features is large.",
+                    "supported": true,
+                    "reason": "Page 45 lists avoiding over‑fitting by careful choice of kernel functions and regularization when features outnumber samples."
+                },
+                {
+                    "claim": "Use separate test set – after tuning on a validation set, evaluate the final model on an independent test set to obtain an unbiased estimate of generalization.",
+                    "supported": true,
+                    "reason": "Page 97 explains that a test set is needed to obtain an unbiased estimate after validation‑based hyperparameter tuning."
+                }
+            ]
+        },
+        {
+            "id": 12,
+            "question": "what is the difference between classification and regression in machine learning give examples of each",
+            "total_claims": 10,
+            "supported_claims": 6,
+            "unsupported_claims": 4,
+            "faithfulness_score": 60,
+            "claims": [
+                {
+                    "claim": "Classification and regression are two different types of supervised‑learning tasks.",
+                    "supported": true,
+                    "reason": "The context describes SVMs and decision trees as supervised learning methods used for classification and regression, confirming both are supervised‑learning tasks."
+                },
+                {
+                    "claim": "Classification predicts a discrete (categorical) target variable.",
+                    "supported": false,
+                    "reason": "The retrieved documents do not provide a definition of classification as predicting discrete targets."
+                },
+                {
+                    "claim": "Support‑vector machines can be used for classification.",
+                    "supported": true,
+                    "reason": "Page 45 states that SVMs are used for classification (as well as regression and outlier detection)."
+                },
+                {
+                    "claim": "Decision trees are described as a method “used for classification and regression”.",
+                    "supported": true,
+                    "reason": "Page 108 explicitly says decision trees are a supervised learning method used for classification and regression."
+                },
+                {
+                    "claim": "Regression predicts a continuous (numeric) target variable.",
+                    "supported": false,
+                    "reason": "The context does not contain a statement defining regression as predicting continuous values."
+                },
+                {
+                    "claim": "Support Vector Regression (SVR) is a regression method mentioned in the documents.",
+                    "supported": true,
+                    "reason": "Page 51 discusses Support Vector Regression as an extension of SVMs for regression problems."
+                },
+                {
+                    "claim": "Kernel Ridge Regression (KRR) is a regression method mentioned in the documents.",
+                    "supported": true,
+                    "reason": "Page 42 describes Kernel ridge regression (KRR) and compares it to SVR, indicating it is a regression technique."
+                },
+                {
+                    "claim": "Nearest‑neighbors regression such as KNeighborsRegressor is a regression method mentioned in the documents.",
+                    "supported": true,
+                    "reason": "Page 75 explains nearest neighbors regression and mentions KNeighborsRegressor as an implementation."
+                },
+                {
+                    "claim": "Classification deals with assigning items to classes (e.g., labeling emails as “spam” or “not spam”).",
+                    "supported": false,
+                    "reason": "The context does not provide this specific example or definition of classification."
+                },
+                {
+                    "claim": "Regression deals with estimating a real‑valued quantity (e.g., predicting house prices).",
+                    "supported": false,
+                    "reason": "The context does not contain this example or definition of regression."
+                }
+            ]
+        },
+        {
+            "id": 13,
+            "question": "what is a confusion matrix in machine learning explain true positive true negative false positive and false negative",
+            "total_claims": 11,
+            "supported_claims": 11,
+            "unsupported_claims": 0,
+            "faithfulness_score": 100,
+            "claims": [
+                {
+                    "claim": "A confusion matrix is a table that compares the predicted class of a classifier with the actual (observed) class.",
+                    "supported": true,
+                    "reason": "The retrieved context defines a confusion matrix as a table relating predicted class (expectation) to actual class (observation)."
+                },
+                {
+                    "claim": "For a binary classification task it is arranged as follows: Predicted Positive/Negative vs Actual Positive/Negative.",
+                    "supported": true,
+                    "reason": "The context provides a binary‑classification table with rows for actual class and columns for predicted class, matching the described arrangement."
+                },
+                {
+                    "claim": "Actual Positive / Predicted Positive = true positive (tp) – correct result.",
+                    "supported": true,
+                    "reason": "The context lists tp (true positive) as a \"Correct result\" in the binary‑classification table."
+                },
+                {
+                    "claim": "Actual Positive / Predicted Negative = false negative (fn) – missing result.",
+                    "supported": true,
+                    "reason": "The context lists fn (false negative) as a \"Missing result\"."
+                },
+                {
+                    "claim": "Actual Negative / Predicted Positive = false positive (fp) – unexpected result.",
+                    "supported": true,
+                    "reason": "The context lists fp (false positive) as an \"Unexpected result\"."
+                },
+                {
+                    "claim": "Actual Negative / Predicted Negative = true negative (tn) – correct absence of result.",
+                    "supported": true,
+                    "reason": "The context lists tn (true negative) as a \"Correct absence of result\"."
+                },
+                {
+                    "claim": "True Positive (tp): the model predicts the positive class and the observation is also positive.",
+                    "supported": true,
+                    "reason": "The definition of tp in the context matches this description."
+                },
+                {
+                    "claim": "True Negative (tn): the model predicts the negative class and the observation is also negative.",
+                    "supported": true,
+                    "reason": "The definition of tn in the context matches this description."
+                },
+                {
+                    "claim": "False Positive (fp): the model predicts the positive class but the observation is negative (an unexpected result).",
+                    "supported": true,
+                    "reason": "The context defines fp as an \"Unexpected result\" where the prediction is positive but the observation is negative."
+                },
+                {
+                    "claim": "False Negative (fn): the model predicts the negative class but the observation is positive (a missing result).",
+                    "supported": true,
+                    "reason": "The context defines fn as a \"Missing result\" where the prediction is negative but the observation is positive."
+                },
+                {
+                    "claim": "These four counts can be extracted from a confusion matrix, e.g., `tn, fp, fn, tp = confusion_matrix(y_true, y_pred).ravel().tolist()`.",
+                    "supported": true,
+                    "reason": "The context includes exactly this code example demonstrating extraction of tn, fp, fn, tp from a confusion matrix."
+                }
+            ]
+        },
+        {
+            "id": 14,
+            "question": "what is the difference between precision recall and f1score in machine learning",
+            "total_claims": 6,
+            "supported_claims": 6,
+            "unsupported_claims": 0,
+            "faithfulness_score": 100,
+            "claims": [
+                {
+                    "claim": "Precision is the proportion of predicted‑positive samples that are actually positive (tp / (tp + fp)).",
+                    "supported": true,
+                    "reason": "The retrieved context defines precision as tp/(tp+fp) (see page 60)."
+                },
+                {
+                    "claim": "Recall (also called sensitivity) is the proportion of actual‑positive samples that are correctly identified (tp / (tp + fn)).",
+                    "supported": true,
+                    "reason": "The context defines recall as tp/(tp+fn) and notes that recall is also called sensitivity (page 60)."
+                },
+                {
+                    "claim": "The F‑score (or F1‑score when β = 1) combines precision and recall into a single number by taking their weighted harmonic mean.",
+                    "supported": true,
+                    "reason": "The context states that the F‑measure is the weighted harmonic mean of precision and recall (pages 57 and 60)."
+                },
+                {
+                    "claim": "F_{β}= \\frac{(1+\\beta^{2})\\;\\text{precision}\\times\\text{recall}}{\\beta^{2}\\;\\text{precision}+\\text{recall}}",
+                    "supported": true,
+                    "reason": "The exact formula for the F‑beta score is given in the context (page 60)."
+                },
+                {
+                    "claim": "For β = 1 this reduces to the harmonic mean of precision and recall, giving equal weight to both.",
+                    "supported": true,
+                    "reason": "The context notes that with β=1 the F‑measure becomes the harmonic mean and precision and recall are equally important (page 57)."
+                },
+                {
+                    "claim": "Thus, precision measures how many selected items are relevant, recall measures how many relevant items are selected, and the F1‑score summarizes the trade‑off between them.",
+                    "supported": true,
+                    "reason": "The definitions of precision and recall in the context correspond to these interpretations, and the F1‑score is described as summarizing the trade‑off (pages 57 and 60)."
+                }
+            ]
+        },
+        {
+            "id": 15,
+            "question": "what is an artificial neural network ann and how does it work",
+            "total_claims": 4,
+            "supported_claims": 4,
+            "unsupported_claims": 0,
+            "faithfulness_score": 100,
+            "claims": [
+                {
+                    "claim": "An artificial neural network (ANN) is a computational model built from layers of “neurons” (units) that transform input data into outputs.",
+                    "supported": true,
+                    "reason": "The retrieved context describes neural networks (e.g., MLP) as models with input, hidden, and output layers where each neuron transforms values from the previous layer, indicating that ANNs are computational models composed of layers of neurons that map inputs to outputs."
+                },
+                {
+                    "claim": "In practice an ANN is implemented as an `nn.Module` that contains a sequence of layers and a `forward(input)` method that returns the network’s output.",
+                    "supported": true,
+                    "reason": "The source 01_introduction_to_neural_networks.pdf states: \"An nn.Module contains layers, and a method forward(input) that returns the output.\""
+                },
+                {
+                    "claim": "During training the network first performs forward propagation, passing the input through each layer (linear weighted sums followed by non‑linear activation functions) to produce a prediction.",
+                    "supported": true,
+                    "reason": "The same source describes the training procedure: \"Process input through the network\" (forward propagation) and earlier sections describe each layer applying a weighted linear summation followed by a non‑linear activation."
+                },
+                {
+                    "claim": "Then backward propagation computes the gradients of a loss function with respect to the network’s parameters (weights and biases) and updates those parameters (e.g., via SGD or Adam) so the network’s predictions improve over time.",
+                    "supported": true,
+                    "reason": "The context explains backpropagation as \"collecting the derivatives of the error with respect to the\" parameters and mentions updating weights. Additionally, 01_supervised_learning.pdf lists SGD and Adam as optimizers used to train MLPs."
+                }
+            ]
+        },
+        {
+            "id": 16,
+            "question": "what is an activation function in a neural network and why is it important explain with examples",
+            "total_claims": 7,
+            "supported_claims": 3,
+            "unsupported_claims": 4,
+            "faithfulness_score": 42.86,
+            "claims": [
+                {
+                    "claim": "An activation function is the non‑linear function that a neuron applies to the weighted sum of its inputs before passing the result to the next layer.",
+                    "supported": true,
+                    "reason": "Page 188 states that each neuron transforms the values from the previous layer with a weighted linear summation followed by a non‑linear activation function, confirming the definition."
+                },
+                {
+                    "claim": "Without a non‑linear activation, a network of stacked linear layers would collapse to a single linear transformation, limiting the model to only linear relationships.",
+                    "supported": false,
+                    "reason": "The retrieved context does not mention the effect of removing non‑linear activations on stacked linear layers."
+                },
+                {
+                    "claim": "By inserting non‑linear activations, the network can approximate complex, non‑linear functions and thus solve more difficult classification or regression tasks.",
+                    "supported": false,
+                    "reason": "The context provides no statement about non‑linear activations enabling approximation of complex functions or improving task difficulty."
+                },
+                {
+                    "claim": "Hyperbolic tangent (tanh) maps inputs to the range (‑1, 1).",
+                    "supported": false,
+                    "reason": "The documents mention the hyperbolic tan function but do not specify its output range."
+                },
+                {
+                    "claim": "The hyperbolic tan function is referenced as being used in hidden layers.",
+                    "supported": true,
+                    "reason": "Page 188 describes hidden layer neurons using a non‑linear activation function such as the hyperbolic tan function."
+                },
+                {
+                    "claim": "The sigmoid kernel is also known as hyperbolic tangent and is often used as a neuron activation function.",
+                    "supported": true,
+                    "reason": "Page 79 explicitly states that the sigmoid kernel is also known as hyperbolic tangent and is often used as a neuron activation function."
+                },
+                {
+                    "claim": "These activation functions introduce the essential non‑linearity that enables neural networks to learn and represent intricate patterns in data.",
+                    "supported": false,
+                    "reason": "The retrieved context does not contain a claim that activation functions provide essential non‑linearity for learning complex patterns."
+                }
+            ]
+        },
+        {
+            "id": 17,
+            "question": "what is backpropagation in a neural network and how does it help in training a model",
+            "total_claims": 4,
+            "supported_claims": 4,
+            "unsupported_claims": 0,
+            "faithfulness_score": 100,
+            "claims": [
+                {
+                    "claim": "Backpropagation is the step in which a neural network traverses backward from the output.",
+                    "supported": true,
+                    "reason": "The context states that backpropagation \"traverses backwards from the output\" (04_backpropagation_and_autograd.pdf, p.7)."
+                },
+                {
+                    "claim": "Backpropagation computes the derivatives of the error (loss) with respect to each parameter (the gradients).",
+                    "supported": true,
+                    "reason": "The context explains that backpropagation involves \"collecting the derivatives of the error with respect to the parameters of the functions (gradients)\" (04_backpropagation_and_autograd.pdf, p.7)."
+                },
+                {
+                    "claim": "Backpropagation uses those gradients to adjust the parameters proportionally to the error—typically via gradient‑descent updates.",
+                    "supported": true,
+                    "reason": "The context notes that backpropagation \"optimizes the parameters using gradient descent\" and that the NN \"adjusts its parameters proportionate to the error\" (04_backpropagation_and_autograd.pdf, p.7)."
+                },
+                {
+                    "claim": "Repeatedly making a guess, measuring the loss, collecting these gradients, and updating the weights enables the network to learn from its mistakes and improve its predictions over successive training iterations.",
+                    "supported": true,
+                    "reason": "The context describes training as an iterative process where the model \"makes a guess about the output, calculates the error (loss), collects the derivatives of the error with respect to its parameters, and optimizes these parameters using gradient descent\" (03_training_neural_networks.pdf, p.1), which matches the claim."
+                }
+            ]
+        },
+        {
+            "id": 18,
+            "question": "what is the difference between cnn and rnn in deep learning explain their applications",
+            "total_claims": 6,
+            "supported_claims": 3,
+            "unsupported_claims": 3,
+            "faithfulness_score": 50,
+            "claims": [
+                {
+                    "claim": "Convolutional Neural Networks (CNNs) – built from convolutional layers that extract spatial patterns from data.",
+                    "supported": false,
+                    "reason": "The context mentions that ConvNeXT relies on convolutional layers, but it does not explicitly state that CNNs extract spatial patterns."
+                },
+                {
+                    "claim": "They are designed to process grid‑like inputs (e.g., images) by applying the same filters across the whole input.",
+                    "supported": false,
+                    "reason": "The retrieved documents do not contain any statement about CNNs processing grid‑like inputs or using the same filters across the whole input."
+                },
+                {
+                    "claim": "Recurrent Neural Networks (RNNs) – built from recurrent layers that maintain a hidden state and process inputs sequentially over time steps.",
+                    "supported": true,
+                    "reason": "The context describes recurrent neural networks in Torch that clone parameters over several timesteps and hold hidden state, confirming this claim."
+                },
+                {
+                    "claim": "They are suited for data where order matters, such as text or time‑series.",
+                    "supported": false,
+                    "reason": "The context provides an example of a CharRNN for character‑level language modeling but does not explicitly state that RNNs are suited for ordered data like text or time‑series."
+                },
+                {
+                    "claim": "CNNs are commonly used for computer‑vision tasks such as image classification (e.g., ConvNeXT and ViT are mentioned for this purpose).",
+                    "supported": true,
+                    "reason": "The context explicitly says \"ViT and ConvNeXT are commonly used for image classification\"."
+                },
+                {
+                    "claim": "RNNs are used for sequence modeling tasks; the example given is a character‑level language model (CharRNN) that maps RNN hidden states to outputs and applies a softmax for text generation.",
+                    "supported": true,
+                    "reason": "The context describes a CharRNN that maps hidden layers to outputs and applies a softmax, which is an example of a sequence‑modeling task."
+                }
+            ]
+        },
+        {
+            "id": 19,
+            "question": "what is gradient descent in deep learning and how does the learning rate affect the training process",
+            "total_claims": 4,
+            "supported_claims": 4,
+            "unsupported_claims": 0,
+            "faithfulness_score": 100,
+            "claims": [
+                {
+                    "claim": "Gradient descent is an optimization method used to train deep‑learning models by iteratively adjusting the model’s parameters in the direction that reduces the loss.",
+                    "supported": true,
+                    "reason": "The context defines optimization as \"the process of adjusting model parameters to reduce model error\" and discusses SGD as an optimizer used for training, which aligns with the claim."
+                },
+                {
+                    "claim": "In the stochastic version (SGD), the true gradient of the loss is approximated by using a single training example (or a small batch) at each step, rather than the full dataset.",
+                    "supported": true,
+                    "reason": "The supervised learning document states that \"SGD approximates the true gradient ... by considering a single training example at a time,\" directly supporting the claim."
+                },
+                {
+                    "claim": "The learning rate is a hyper‑parameter that determines how large each update to the parameters will be.",
+                    "supported": true,
+                    "reason": "The training neural networks document lists \"Learning Rate - how much to update models parameters at each batch/epoch\" and notes it is a hyperparameter."
+                },
+                {
+                    "claim": "It controls the step‑size in parameter space: a smaller learning rate makes the model learn more slowly, while a larger learning rate can cause rapid but potentially unstable or unpredictable training behavior.",
+                    "supported": true,
+                    "reason": "The same document explains that \"Smaller values yield slow learning speed, while large values may result in unpredictable behavior during training,\" and another source mentions the learning rate controls the step‑size in parameter space."
+                }
+            ]
+        },
+        {
+            "id": 20,
+            "question": "what is a loss function in deep learning explain the difference between mean squared error mse and crossentropy loss",
+            "total_claims": 13,
+            "supported_claims": 13,
+            "unsupported_claims": 0,
+            "faithfulness_score": 100,
+            "claims": [
+                {
+                    "claim": "A loss function receives a pair (output, target) and returns a scalar estimating how far the network’s output is from the desired target.",
+                    "supported": true,
+                    "reason": "The context states: \"A loss function takes the (output, target) pair of inputs, and computes a value that estimates how far away the output is from the target.\""
+                },
+                {
+                    "claim": "During back‑propagation the gradients of this scalar are used to update the model parameters.",
+                    "supported": true,
+                    "reason": "The context explains that calling loss.backward() differentiates the graph with respect to the neural net parameters and accumulates gradients, which are then used for parameter updates."
+                },
+                {
+                    "claim": "MSE computes the average of the squared differences between each predicted value and the corresponding true value.",
+                    "supported": true,
+                    "reason": "The context describes mean_squared_error as computing the expected value of the squared error, i.e., the average of squared differences."
+                },
+                {
+                    "claim": "MSE is a regression‑oriented loss that penalises larger errors more heavily because the differences are squared.",
+                    "supported": true,
+                    "reason": "The context notes that MSE is used for regression tasks and is based on squared (quadratic) error, which inherently penalises larger errors more."
+                },
+                {
+                    "claim": "MSE is also described as the “mean_squared_error” risk metric.",
+                    "supported": true,
+                    "reason": "The context refers to a \"mean_squared_error function\" that computes a risk metric."
+                },
+                {
+                    "claim": "nn.CrossEntropyLoss internally combines LogSoftmax and NLLLoss.",
+                    "supported": true,
+                    "reason": "The context explicitly says: \"nn.CrossEntropyLoss combines nn.LogSoftmax and nn.NLLLoss.\""
+                },
+                {
+                    "claim": "Cross‑Entropy loss is used for classification tasks.",
+                    "supported": true,
+                    "reason": "The context lists nn.CrossEntropyLoss among common loss functions for classification."
+                },
+                {
+                    "claim": "The model’s raw output logits are first normalised to probabilities and then the negative log‑likelihood of the true class is computed.",
+                    "supported": true,
+                    "reason": "The context states that CrossEntropyLoss normalizes logits and computes the prediction error (negative log‑likelihood)."
+                },
+                {
+                    "claim": "This loss measures how well the predicted probability distribution matches the true class labels (log loss).",
+                    "supported": true,
+                    "reason": "The context defines log loss (cross‑entropy loss) as measuring the fit between probability estimates and true labels."
+                },
+                {
+                    "claim": "MSE measures squared error for continuous targets (regression).",
+                    "supported": true,
+                    "reason": "The context associates mean squared error with regression tasks."
+                },
+                {
+                    "claim": "Cross‑Entropy measures the negative log‑likelihood for categorical targets (classification).",
+                    "supported": true,
+                    "reason": "The context describes cross‑entropy (log loss) as negative log‑likelihood used for classification."
+                },
+                {
+                    "claim": "MSE formulation averages squared differences.",
+                    "supported": true,
+                    "reason": "The definition of mean squared error in the context is the average of squared errors."
+                },
+                {
+                    "claim": "Cross‑Entropy formulation first applies a softmax to obtain probabilities then takes the negative log of the probability assigned to the correct class.",
+                    "supported": true,
+                    "reason": "The context explains that nn.CrossEntropyLoss combines LogSoftmax (softmax + log) with NLLLoss, which computes the negative log of the correct class probability."
+                }
+            ]
+        },
+        {
+            "id": 21,
+            "question": "what is natural language processing nlp and what are its major applications",
+            "total_claims": 2,
+            "supported_claims": 2,
+            "unsupported_claims": 0,
+            "faithfulness_score": 100,
+            "claims": [
+                {
+                    "claim": "Natural Language Processing (NLP) is the broader field focused on enabling computers to understand, interpret, and generate human language.",
+                    "supported": true,
+                    "reason": "The context on page 2 explicitly defines NLP as the broader field focused on enabling computers to understand, interpret, and generate human language."
+                },
+                {
+                    "claim": "Its major applications include techniques and tasks such as sentiment analysis, named entity recognition, and machine translation.",
+                    "supported": true,
+                    "reason": "The same context lists sentiment analysis, named entity recognition, and machine translation as techniques and tasks encompassed by NLP."
+                }
+            ]
+        },
+        {
+            "id": 22,
+            "question": "what is tokenization in nlp and what are the differences between word tokenization and sentence tokenization",
+            "total_claims": 7,
+            "supported_claims": 6,
+            "unsupported_claims": 1,
+            "faithfulness_score": 85.71,
+            "claims": [
+                {
+                    "claim": "Tokenization is the process of breaking raw text into smaller units called tokens so that a model can work with them.",
+                    "supported": true,
+                    "reason": "The context describes tokenization algorithms that split raw text into words, subwords, or characters, which are smaller units used by models."
+                },
+                {
+                    "claim": "In the examples given, tokenizers split the text into words, subwords, or characters, each of which is then assigned an identifier that the model uses.",
+                    "supported": false,
+                    "reason": "The context explicitly states that each word receives an ID, but it does not provide evidence that subwords or characters are assigned identifiers."
+                },
+                {
+                    "claim": "Word‑based tokenization splits the text at word boundaries, often simply by using whitespace (e.g., Python’s `split()` function).",
+                    "supported": true,
+                    "reason": "The context includes an example using Python's `split()` function to tokenize text by whitespace."
+                },
+                {
+                    "claim": "Word‑based tokenization produces one token per word.",
+                    "supported": true,
+                    "reason": "The context explains that the goal is to split raw text into words and assign a numerical representation to each word."
+                },
+                {
+                    "claim": "Word‑based tokenization can be extended with extra rules for punctuation, which may increase the size of the vocabulary because each distinct word (and punctuation variant) receives its own ID.",
+                    "supported": true,
+                    "reason": "The context mentions variations of word tokenizers with extra punctuation rules that lead to larger vocabularies, where each token gets an ID."
+                },
+                {
+                    "claim": "The provided documents do not contain information about sentence tokenization, so I cannot answer that part based on the given sources.",
+                    "supported": true,
+                    "reason": "A review of the retrieved context shows no mention of sentence tokenization."
+                },
+                {
+                    "claim": "Tokenization refers to converting text into tokens, and word tokenization specifically creates tokens at word boundaries, whereas details about sentence tokenization are not available in the supplied material.",
+                    "supported": true,
+                    "reason": "The context supports the definition of tokenization, the word‑boundary behavior of word tokenizers, and the absence of sentence‑tokenization information."
+                }
+            ]
+        },
+        {
+            "id": 23,
+            "question": "what are stop words in nlp and why are they removed during text preprocessing",
+            "total_claims": 4,
+            "supported_claims": 4,
+            "unsupported_claims": 0,
+            "faithfulness_score": 100,
+            "claims": [
+                {
+                    "claim": "Stop words are common words such as “and”, “the”, “him”, etc.",
+                    "supported": true,
+                    "reason": "The context states: \"Stop words are words like “and”, “the”, “him”, which are presumed to be uninformative...\" confirming these examples."
+                },
+                {
+                    "claim": "Stop words are assumed to carry little informative value about the content of a text.",
+                    "supported": true,
+                    "reason": "The context describes stop words as \"presumed to be uninformative in representing the content of a text\"."
+                },
+                {
+                    "claim": "Stop words are often removed during preprocessing.",
+                    "supported": true,
+                    "reason": "The context notes that stop words \"may be removed to avoid them being construed as informative for prediction,\" indicating removal in preprocessing."
+                },
+                {
+                    "claim": "They are removed so they are not mistakenly treated as useful features for prediction.",
+                    "supported": true,
+                    "reason": "The context explains removal is to \"avoid them being construed as informative for prediction,\" which aligns with preventing them from being treated as useful features."
+                }
+            ]
+        },
+        {
+            "id": 24,
+            "question": "what is the difference between stemming and lemmatization in nlp",
+            "total_claims": 1,
+            "supported_claims": 0,
+            "unsupported_claims": 1,
+            "faithfulness_score": 0,
+            "claims": [
+                {
+                    "claim": "I don't know based on the provided documents.",
+                    "supported": false,
+                    "reason": "The retrieved context contains information about NLP, LLMs, and tokenization, but does not provide evidence that the answerer lacks knowledge or cannot answer; therefore the claim is unsupported."
+                }
+            ]
+        },
+        {
+            "id": 25,
+            "question": "what are word embeddings in nlp and how do word2vec and glove represent words",
+            "total_claims": 0,
+            "supported_claims": 0,
+            "unsupported_claims": 0,
+            "faithfulness_score": 0,
+            "claims": []
+        },
+        {
+            "id": 26,
+            "question": "what is generative ai and how is it different from traditional machine learning",
+            "total_claims": 8,
+            "supported_claims": 7,
+            "unsupported_claims": 1,
+            "faithfulness_score": 87.5,
+            "claims": [
+                {
+                    "claim": "Generative AI refers to systems that create new, coherent, and context‑relevant output (such as text) from a prompt or input.",
+                    "supported": true,
+                    "reason": "The context states that generative AI \"involves creating coherent and contextually relevant text based on a prompt or input\" (03_word_embeddings.pdf, p.4)."
+                },
+                {
+                    "claim": "GPT‑2 is a decoder‑only model.",
+                    "supported": true,
+                    "reason": "The context explicitly says \"GPT-2 is a decoder-only model\" (03_word_embeddings.pdf, p.4)."
+                },
+                {
+                    "claim": "GPT‑2 has been pretrained on large amounts of text.",
+                    "supported": true,
+                    "reason": "The context notes GPT‑2 is \"pretrained on a large amount of text\" (03_word_embeddings.pdf, p.4)."
+                },
+                {
+                    "claim": "GPT‑2 can generate convincing text given a prompt.",
+                    "supported": true,
+                    "reason": "The context mentions GPT‑2 \"can generate convincing (though not always true!) text given a prompt\" (03_word_embeddings.pdf, p.4)."
+                },
+                {
+                    "claim": "GPT‑2 can handle other NLP tasks without explicit training.",
+                    "supported": true,
+                    "reason": "The context says GPT‑2 can \"complete other NLP tasks like question answering despite not being explicitly trained to\" (03_word_embeddings.pdf, p.4)."
+                },
+                {
+                    "claim": "Many traditional machine‑learning models are built for understanding existing input rather than producing new content.",
+                    "supported": false,
+                    "reason": "The retrieved context does not provide evidence for this general statement about traditional machine‑learning models."
+                },
+                {
+                    "claim": "Encoder‑only models are typically used for tasks that require input comprehension, such as sentence classification or named‑entity recognition.",
+                    "supported": true,
+                    "reason": "The context lists encoder‑only models as good for \"tasks that require understanding of the input, such as sentence classification and named entity recognition\" (04_transformer_architecture.pdf, p.7)."
+                },
+                {
+                    "claim": "Decoder‑only models are specifically suited for generative tasks like text generation.",
+                    "supported": true,
+                    "reason": "The context describes decoder‑only models as good for \"generative tasks such as text generation\" (04_transformer_architecture.pdf, p.7)."
+                }
+            ]
+        },
+        {
+            "id": 27,
+            "question": "what is a large language model llm and how does it generate humanlike text",
+            "total_claims": 6,
+            "supported_claims": 6,
+            "unsupported_claims": 0,
+            "faithfulness_score": 100,
+            "claims": [
+                {
+                    "claim": "A Large Language Model (LLM) is a massive, data‑rich subset of Natural Language Processing models.",
+                    "supported": true,
+                    "reason": "The introduction text states that LLMs are a powerful subset of NLP models characterized by massive size and extensive training data."
+                },
+                {
+                    "claim": "LLMs use a decoder‑only architecture (e.g., GPT, Llama).",
+                    "supported": true,
+                    "reason": "The attention mechanism document explicitly says \"Models (LLMs) use the decoder-only architecture\" and lists GPT and Llama as examples."
+                },
+                {
+                    "claim": "LLMs predict the next token in a sequence.",
+                    "supported": true,
+                    "reason": "The same document notes that during pretraining the model learns to predict the next token on vast amounts of text data."
+                },
+                {
+                    "claim": "LLMs are pre‑trained on vast amounts of text to learn next‑token prediction.",
+                    "supported": true,
+                    "reason": "The attention mechanism source describes pretraining as learning to predict the next token on vast amounts of text."
+                },
+                {
+                    "claim": "LLMs are then fine‑tuned (instruction tuning) to follow user instructions.",
+                    "supported": true,
+                    "reason": "The attention mechanism source lists instruction tuning as the second training phase where the model is fine‑tuned to follow instructions."
+                },
+                {
+                    "claim": "LLMs acquire the ability to generate coherent, context‑appropriate language that reads like human‑written text.",
+                    "supported": true,
+                    "reason": "Both the introduction and attention mechanism documents mention that modern LLMs can generate human‑like, coherent, and contextually relevant text."
+                }
+            ]
+        },
+        {
+            "id": 28,
+            "question": "what is retrievalaugmented generation rag and why is it used in large language model applications",
+            "total_claims": 6,
+            "supported_claims": 5,
+            "unsupported_claims": 1,
+            "faithfulness_score": 83.33,
+            "claims": [
+                {
+                    "claim": "Retrieval‑augmented generation (RAG) is a pattern in which a language model first retrieves relevant pieces of external data (e.g., documents, database records, or recent news) at inference time and then generates its response using that retrieved context.",
+                    "supported": true,
+                    "reason": "The context describes RAG as augmenting LLMs by providing inference‑time access to a set of data, implying retrieval of external data before generation."
+                },
+                {
+                    "claim": "In practice, a RAG system combines a retrieval component (often a vector store or search index) with a generative LLM so that the model can answer questions with up‑to‑date, private, or domain‑specific information that may not be present in its pre‑training data.",
+                    "supported": true,
+                    "reason": "The context mentions building a retriever tool (e.g., semantic search) and using it with LLMs to access private, recent, or otherwise unavailable data."
+                },
+                {
+                    "claim": "It gives the model access to information that was not included in its original training set (e.g., recent events, proprietary documents).",
+                    "supported": true,
+                    "reason": "The context explicitly states that RAG can provide private data, recent data, or data not part of the LLM’s training set."
+                },
+                {
+                    "claim": "Improves factual grounding and reduces hallucinations by anchoring the generation in retrieved evidence.",
+                    "supported": false,
+                    "reason": "The retrieved context does not mention factual grounding or hallucination reduction as benefits of RAG."
+                },
+                {
+                    "claim": "Allows the system to handle very large corpora efficiently, retrieving only the most relevant chunks at query time and keeping the LLM’s context size manageable.",
+                    "supported": true,
+                    "reason": "The context describes retrieving relevant chunks at query time and offloading them to keep the orchestrator context clean, supporting efficiency claims."
+                },
+                {
+                    "claim": "These benefits make RAG especially valuable for sophisticated question‑answering chatbots and other applications that require accurate, up‑to‑date, or domain‑specific answers.",
+                    "supported": true,
+                    "reason": "The context highlights sophisticated Q&A chatbots as a primary application of RAG."
+                }
+            ]
+        },
+        {
+            "id": 29,
+            "question": "what is a vector database and how does it help in a retrievalaugmented generation rag system",
+            "total_claims": 3,
+            "supported_claims": 3,
+            "unsupported_claims": 0,
+            "faithfulness_score": 100,
+            "claims": [
+                {
+                    "claim": "A vector database (often called a vector store) is a storage system that holds the numerical embedding vectors created from documents.",
+                    "supported": true,
+                    "reason": "The context describes a \"vector store\" where chunks are indexed (01_rag_fundamentals.pdf, p.36) and mentions vectorization as turning documents into numerical feature vectors (04_preprocessing_and_pipelines.pdf, p.17), implying the store holds those vectors."
+                },
+                {
+                    "claim": "By indexing these vectors, the system can quickly perform similarity searches—finding the chunks or documents whose embeddings are closest to a query embedding.",
+                    "supported": true,
+                    "reason": "The context states \"Index chunks in a vector store and query by similarity\" (01_rag_fundamentals.pdf, p.36) and notes that VectorStoreRetriever supports a \"similarity\" search type (01_rag_fundamentals.pdf, p.49)."
+                },
+                {
+                    "claim": "In a retrieval‑augmented generation (RAG) pipeline, the vector store is wrapped as a retriever that supplies the most relevant passages to the LLM, allowing the model to generate answers that are grounded in the retrieved content.",
+                    "supported": true,
+                    "reason": "The context explicitly says \"Wrap the store as a retriever\" (01_rag_fundamentals.pdf, p.36) and that retrievers can be used \"combine a question with retrieved context in a prompt for an LLM\" (01_rag_fundamentals.pdf, p.49), which matches the claim."
+                }
+            ]
+        },
+        {
+            "id": 30,
+            "question": "what is the difference between a traditional rag system and an agentic rag system",
+            "total_claims": 7,
+            "supported_claims": 6,
+            "unsupported_claims": 1,
+            "faithfulness_score": 85.71,
+            "claims": [
+                {
+                    "claim": "A traditional RAG system follows a fixed “retrieve‑then‑generate” pipeline: the user query is sent to a retriever, the retrieved chunks are passed straight to the language model, and the model produces an answer.",
+                    "supported": false,
+                    "reason": "The retrieved context does not describe a traditional retrieve‑then‑generate pipeline; it only discusses agentic RAG patterns."
+                },
+                {
+                    "claim": "An agentic RAG system inserts an autonomous agent (or a hierarchy of sub‑agents) that can decide how and when to retrieve, apply skills, grade the evidence, and synthesize the response.",
+                    "supported": true,
+                    "reason": "Page 1 of 01_rag_fundamentals.pdf describes Deep Agents that orchestrate retrieval, analysis, and synthesis, and mentions skills‑guided retrieval and rubric‑checked grounding, indicating decision‑making by an agent."
+                },
+                {
+                    "claim": "The agent can choose which index or retrieval tool to use (skills‑guided retrieval).",
+                    "supported": true,
+                    "reason": "The same page explicitly states that skills‑guided retrieval lets the agent decide which index to use."
+                },
+                {
+                    "claim": "The agent can run a grader sub‑agent with rubric‑based grounding.",
+                    "supported": true,
+                    "reason": "Page 1 of 01_rag_fundamentals.pdf mentions a grader sub‑agent configured with RubricMiddleware for rubric‑checked grounding."
+                },
+                {
+                    "claim": "The agent can stream and chunk documents, delegate analysis to sub‑agents, and synthesize a final answer with links to sources.",
+                    "supported": true,
+                    "reason": "Page 16 of 01_rag_fundamentals.pdf describes streaming, chunking, launching sub‑agents for each chunk, and synthesizing a final answer with documentation links."
+                },
+                {
+                    "claim": "The answer cites “RAG patterns Deep Agents allows you to orchestrate retrieval, analysis, and synthesis… Skills‑guided retrieval… Rubric‑checked grounding” from 01_rag_fundamentals.pdf, Page 1.",
+                    "supported": true,
+                    "reason": "The cited text matches the content on Page 1 of 01_rag_fundamentals.pdf."
+                },
+                {
+                    "claim": "The answer cites “Build an agentic RAG system that can decide when to use the retriever tool” from 03_agentic_rag.pdf, Page 27.",
+                    "supported": true,
+                    "reason": "Page 27 of 03_agentic_rag.pdf contains that statement about building an agentic RAG system that can decide when to use the retriever tool."
+                }
+            ]
+        }
+    ]
+}

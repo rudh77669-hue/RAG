@@ -1,0 +1,281 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Documentation Assistant</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, sans-serif;
+            background: #f4f6fa;
+            color: #202938;
+            min-height: 100vh;
+        }
+
+        header {
+            background: #172554;
+            color: white;
+            padding: 22px 8%;
+        }
+
+        header h1 {
+            font-size: 25px;
+            margin-bottom: 5px;
+        }
+
+        header p {
+            color: #cbd5e1;
+            font-size: 14px;
+        }
+
+        .container {
+            max-width: 850px;
+            margin: 45px auto;
+            padding: 0 20px;
+        }
+
+        .welcome {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .welcome h2 {
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+
+        .welcome p {
+            color: #64748b;
+            line-height: 1.6;
+        }
+
+        .chat-box {
+            background: white;
+            padding: 25px;
+            border-radius: 12px;
+            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.05);
+        }
+
+        label {
+            display: block;
+            font-weight: bold;
+            margin-bottom: 12px;
+        }
+
+        textarea {
+            width: 100%;
+            min-height: 110px;
+            padding: 15px;
+            border: 1px solid #cbd5e1;
+            border-radius: 8px;
+            resize: vertical;
+            font-size: 15px;
+            font-family: inherit;
+            outline: none;
+        }
+
+        textarea:focus {
+            border-color: #2563eb;
+        }
+
+        button {
+            margin-top: 15px;
+            background: #2563eb;
+            color: white;
+            border: none;
+            padding: 12px 24px;
+            border-radius: 7px;
+            font-size: 15px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background: #1d4ed8;
+        }
+
+        button:disabled {
+            background: #94a3b8;
+            cursor: not-allowed;
+        }
+
+        .result {
+            margin-top: 30px;
+        }
+
+        .question-card,
+        .answer-card,
+        .sources-card {
+            background: white;
+            border-radius: 10px;
+            padding: 20px;
+            margin-bottom: 18px;
+            border: 1px solid #e2e8f0;
+        }
+
+        .result h3 {
+            font-size: 16px;
+            margin-bottom: 12px;
+            color: #172554;
+        }
+
+        .question-text {
+            color: #475569;
+            line-height: 1.6;
+        }
+
+        .answer-text {
+            white-space: pre-wrap;
+            line-height: 1.8;
+            color: #334155;
+            overflow-wrap: anywhere;
+        }
+
+        .sources-card ul {
+            padding-left: 20px;
+        }
+
+        .sources-card li {
+            margin: 8px 0;
+            color: #475569;
+            font-size: 14px;
+        }
+
+        .empty-state {
+            text-align: center;
+            color: #94a3b8;
+            margin-top: 25px;
+            font-size: 14px;
+        }
+
+        footer {
+            text-align: center;
+            color: #94a3b8;
+            font-size: 13px;
+            padding: 25px;
+        }
+
+        @media (max-width: 600px) {
+            header {
+                padding: 20px;
+            }
+
+            .container {
+                margin: 30px auto;
+            }
+
+            .welcome h2 {
+                font-size: 23px;
+            }
+
+            .chat-box {
+                padding: 18px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Documentation Assistant</h1>
+        <p>Retrieval-Augmented Generation Documentation Assistant</p>
+    </header>
+
+    <main class="container">
+
+        <section class="welcome">
+            <h2>Ask Your Technical Questions</h2>
+            <p>
+                Get answers from your documentation using AI-powered
+                document retrieval.
+            </p>
+        </section>
+
+        <section class="chat-box">
+
+            <form method="POST" id="questionForm">
+
+                <label for="question">Enter your question</label>
+
+                <textarea
+                    id="question"
+                    name="question"
+                    placeholder="Example: What is Python?"
+                    required
+                >{{ question }}</textarea>
+
+                <button type="submit" id="submitBtn">
+                    Ask Question
+                </button>
+
+            </form>
+
+        </section>
+
+        {% if answer %}
+
+        <section class="result">
+
+            <div class="question-card">
+                <h3>Your Question</h3>
+                <p class="question-text">{{ question }}</p>
+            </div>
+
+            <div class="answer-card">
+                <h3>AI Answer</h3>
+                <div class="answer-text">{{ answer }}</div>
+            </div>
+
+            {% if sources %}
+
+            <div class="sources-card">
+                <h3>Retrieved Sources</h3>
+
+                <ul>
+                    {% for source in sources %}
+                    <li>
+                        {{ source.source }} — Page {{ source.page }}
+                    </li>
+                    {% endfor %}
+                </ul>
+
+            </div>
+
+            {% endif %}
+
+        </section>
+
+        {% else %}
+
+        <div class="empty-state">
+            Your answer will appear here.
+        </div>
+
+        {% endif %}
+
+    </main>
+
+    <footer>
+        DevDocs AI | Built with Flask, FAISS, LangChain and Groq
+    </footer>
+
+    <script>
+        const form = document.getElementById("questionForm");
+        const button = document.getElementById("submitBtn");
+
+        form.addEventListener("submit", function () {
+            button.disabled = true;
+            button.textContent = "Generating Answer...";
+        });
+    </script>
+
+</body>
+</html>

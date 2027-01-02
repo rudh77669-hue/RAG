@@ -1,0 +1,1430 @@
+[
+    {
+        "id": 1,
+        "question": "what is python and what are its main features",
+        "generated_answer": "Python is a programming language that can be used interactively through its interpreter .  It supports comments that begin with the hash character (#) and extend to the end of the line .  The language provides dynamic typing, with built‑in numeric types such as int and float, and arithmetic operators like + ‑ * / that work directly in the interpreter .  \n\nPython’s object‑oriented features include classes that bundle data and functionality, support multiple inheritance, method overriding, and calling base‑class methods .  It also offers a module system that lets you place definitions in separate files and import them into other scripts or the interactive session .  \n\nFor flow control, Python includes statements such as if/elif/else, for, and while to direct program execution .  \n\nThese characteristics—interactive use, simple comment syntax, dynamic typing, built‑in arithmetic, full object‑oriented support, a modular import system, and clear control‑flow statements—are among Python’s main features.",
+        "generated_sources": [
+            {
+                "source": "01_python_fundamentals.pdf",
+                "page": 4
+            },
+            {
+                "source": "01_python_fundamentals.pdf",
+                "page": 4
+            },
+            {
+                "source": "01_python_fundamentals.pdf",
+                "page": 4
+            },
+            {
+                "source": "04_exceptions_classes_and_libraries.pdf",
+                "page": 12
+            },
+            {
+                "source": "03_modules_and_io.pdf",
+                "page": 1
+            },
+            {
+                "source": "02_control_flow_and_data_structures.pdf",
+                "page": 1
+            }
+        ],
+        "retrieved_sources": [
+            {
+                "source": "04_exceptions_classes_and_libraries.pdf",
+                "page": 12
+            },
+            {
+                "source": "01_python_fundamentals.pdf",
+                "page": 4
+            },
+            {
+                "source": "01_python_fundamentals.pdf",
+                "page": 4
+            },
+            {
+                "source": "03_modules_and_io.pdf",
+                "page": 1
+            },
+            {
+                "source": "02_control_flow_and_data_structures.pdf",
+                "page": 1
+            }
+        ],
+        "expected_answer": "Python is a high-level, interpreted, general-purpose programming language known for its simple and readable syntax. Its main features include dynamic typing, support for object-oriented programming, an extensive standard library, reusable modules and packages, and cross-platform compatibility.",
+        "category": "Python",
+        "timestamp": "2027-01-01T19:50:21.268434",
+        "relevant_sources": [
+            "01_python_fundamentals.pdf",
+            "04_exceptions_classes_and_libraries.pdf",
+            "03_modules_and_io.pdf",
+            "02_control_flow_and_data_structures.pdf"
+        ]
+    },
+    {
+        "id": 2,
+        "question": "what are python variables and how does variable assignment work in python",
+        "generated_answer": "Python variables are simply names that are bound to objects. When you assign a value to a name, the name becomes a reference to that existing object rather than a copy of it. Consequently, simple assignment never copies data; multiple variables can refer to the same mutable object, so a change made through one variable is visible through all other variables that reference that object. This behavior is often described as *aliasing*.\n\n**Sources**  \n- Simple assignment in Python never copies data; the variable refers to the existing list, and changes are seen through all other variables that refer to it.   \n- Objects have individuality, and multiple names can be bound to the same object (aliasing), which can affect mutable objects such as lists.",
+        "generated_sources": [
+            {
+                "source": "01_python_fundamentals.pdf",
+                "page": 10
+            },
+            {
+                "source": "04_exceptions_classes_and_libraries.pdf",
+                "page": 12
+            }
+        ],
+        "retrieved_sources": [
+            {
+                "source": "01_python_fundamentals.pdf",
+                "page": 10
+            },
+            {
+                "source": "01_python_fundamentals.pdf",
+                "page": 6
+            },
+            {
+                "source": "04_exceptions_classes_and_libraries.pdf",
+                "page": 12
+            },
+            {
+                "source": "04_exceptions_classes_and_libraries.pdf",
+                "page": 17
+            },
+            {
+                "source": "01_python_fundamentals.pdf",
+                "page": 4
+            }
+        ],
+        "expected_answer": "Variables in Python are names used to store and reference data values. A variable is created when a value is assigned using the = operator. Python does not require explicit variable type declarations because it uses dynamic typing, meaning the variable's type is determined by the assigned value.",
+        "category": "Python",
+        "timestamp": "2027-01-01T19:52:51.563064",
+        "relevant_sources": [
+            "01_python_fundamentals.pdf"
+        ]
+    },
+    {
+        "id": 3,
+        "question": "what are the different builtin data types available in python explain with examples",
+        "generated_answer": "Python includes several built‑in compound data types that let you group values together:\n\n* **Lists** – ordered, mutable sequences written with square brackets.  \n  Example: `my_list = [1, 2, 3]` (you can add items with `list.append()`).  \n  *Source: 01_python_fundamentals.pdf, Page:10*\n\n* **Sets** – unordered collections with no duplicate elements. They are created with curly braces or the `set()` function (use `set()` for an empty set).  \n  Example: `my_set = {1, 2, 3}` or `empty_set = set()`.  \n  *Source: 02_control_flow_and_data_structures.pdf, Page:26*\n\n* **Dictionaries** – mappings of keys to values, often called “associative memories.”  \n  Example: `my_dict = {'a': 1, 'b': 2}`.  \n  *Source: 02_control_flow_and_data_structures.pdf, Page:26*\n\n* **Classes** – while not a container type, Python’s class mechanism is built into the language and lets you bundle data and functionality together.  \n  Example:  \n  ```python\n  class Point:\n      def __init__(self, x, y):\n          self.x = x\n          self.y = y\n  ```  \n  *Source: 04_exceptions_classes_and_libraries.pdf, Page:12*",
+        "generated_sources": [
+            {
+                "source": "01_python_fundamentals.pdf",
+                "page": 10
+            },
+            {
+                "source": "02_control_flow_and_data_structures.pdf",
+                "page": 26
+            },
+            {
+                "source": "04_exceptions_classes_and_libraries.pdf",
+                "page": 12
+            }
+        ],
+        "retrieved_sources": [
+            {
+                "source": "02_control_flow_and_data_structures.pdf",
+                "page": 26
+            },
+            {
+                "source": "02_control_flow_and_data_structures.pdf",
+                "page": 19
+            },
+            {
+                "source": "04_exceptions_classes_and_libraries.pdf",
+                "page": 12
+            },
+            {
+                "source": "01_python_fundamentals.pdf",
+                "page": 10
+            },
+            {
+                "source": "04_exceptions_classes_and_libraries.pdf",
+                "page": 12
+            }
+        ],
+        "expected_answer": "Python provides several built-in data types, including integers (int) for whole numbers, floating-point numbers (float) for decimal values, strings (str) for text, booleans (bool) for True or False values, lists (list) for ordered and mutable collections, tuples (tuple) for ordered and immutable collections, sets (set) for unique elements, and dictionaries (dict) for storing key-value pairs.",
+        "category": "Python",
+        "timestamp": "2027-01-01T19:54:01.652276",
+        "relevant_sources": [
+            "01_python_fundamentals.pdf",
+            "02_control_flow_and_data_structures.pdf"
+        ]
+    },
+    {
+        "id": 4,
+        "question": "what is the difference between a list and a tuple in python",
+        "generated_answer": "Lists are mutable sequence types – you can change, add, or remove their elements (e.g., with `list.append()`), and they are typically used for collections of homogeneous items that you may need to modify. Tuples, by contrast, are immutable – once created their contents cannot be changed – and are usually employed for heterogeneous collections that are fixed, often for packing/unpacking values.",
+        "generated_sources": [
+            {
+                "source": "02_control_flow_and_data_structures.pdf",
+                "page": 25
+            },
+            {
+                "source": "01_python_fundamentals.pdf",
+                "page": 10
+            }
+        ],
+        "retrieved_sources": [
+            {
+                "source": "02_control_flow_and_data_structures.pdf",
+                "page": 25
+            },
+            {
+                "source": "02_control_flow_and_data_structures.pdf",
+                "page": 26
+            },
+            {
+                "source": "01_python_fundamentals.pdf",
+                "page": 10
+            },
+            {
+                "source": "02_control_flow_and_data_structures.pdf",
+                "page": 24
+            },
+            {
+                "source": "02_control_flow_and_data_structures.pdf",
+                "page": 25
+            }
+        ],
+        "expected_answer": "A list and a tuple are both ordered collections used to store multiple elements in Python. The main difference is that lists are mutable, meaning their elements can be modified, added, or removed after creation, whereas tuples are immutable and cannot be changed after creation. Lists use square brackets [], while tuples generally use parentheses ().",
+        "category": "Python",
+        "timestamp": "2027-01-01T19:55:18.223910",
+        "relevant_sources": [
+            "02_control_flow_and_data_structures.pdf",
+            "01_python_fundamentals.pdf"
+        ]
+    },
+    {
+        "id": 5,
+        "question": "what is the difference between break continue and pass statements in python",
+        "generated_answer": "**Break** – Stops the loop immediately. When a loop ends because of a `break`, the loop’s `else` clause is not executed. \n\n**Pass** – A statement that does nothing. It is used when a syntactically required statement is needed but no action is desired, such as a placeholder for a class, function, or conditional body. \n\n**Continue** – The provided documents do not contain information about the `continue` statement. ",
+        "generated_sources": [
+            {
+                "source": "02_control_flow_and_data_structures.pdf",
+                "page": 4
+            },
+            {
+                "source": "02_control_flow_and_data_structures.pdf",
+                "page": 4
+            }
+        ],
+        "retrieved_sources": [
+            {
+                "source": "02_control_flow_and_data_structures.pdf",
+                "page": 4
+            },
+            {
+                "source": "02_control_flow_and_data_structures.pdf",
+                "page": 4
+            },
+            {
+                "source": "02_control_flow_and_data_structures.pdf",
+                "page": 5
+            },
+            {
+                "source": "02_control_flow_and_data_structures.pdf",
+                "page": 1
+            },
+            {
+                "source": "04_exceptions_classes_and_libraries.pdf",
+                "page": 7
+            }
+        ],
+        "expected_answer": "- break terminates the nearest enclosing loop immediately. - continue skips the remaining statements in the current iteration and moves to the next iteration.- pass is a null statement that performs no operation. It is used as a placeholder where a statement is syntactically required",
+        "category": "Python",
+        "timestamp": "2027-01-01T19:56:05.941575",
+        "relevant_sources": [
+            "02_control_flow_and_data_structures.pdf"
+        ]
+    },
+    {
+        "id": 6,
+        "question": "what are python functions and what is the difference between parameters and arguments",
+        "generated_answer": "Python functions are reusable blocks of code defined with `def` that can accept input values. The names listed in the function definition are **parameters**, while the values supplied when the function is called are **arguments**. For example, in the definition `def standard_arg(arg): …` the name `arg` is a parameter, and a call such as `standard_arg(2)` or `standard_arg(arg=2)` passes the argument `2` to that parameter . The same distinction is shown in other examples where calls like `parrot(voltage=1000)` provide arguments for the parameters defined in `def parrot(voltage, state='a stiff', …)` .",
+        "generated_sources": [
+            {
+                "source": "02_control_flow_and_data_structures.pdf",
+                "page": 13
+            },
+            {
+                "source": "02_control_flow_and_data_structures.pdf",
+                "page": 11
+            }
+        ],
+        "retrieved_sources": [
+            {
+                "source": "02_control_flow_and_data_structures.pdf",
+                "page": 11
+            },
+            {
+                "source": "04_exceptions_classes_and_libraries.pdf",
+                "page": 17
+            },
+            {
+                "source": "02_control_flow_and_data_structures.pdf",
+                "page": 10
+            },
+            {
+                "source": "02_control_flow_and_data_structures.pdf",
+                "page": 12
+            },
+            {
+                "source": "02_control_flow_and_data_structures.pdf",
+                "page": 13
+            }
+        ],
+        "expected_answer": "A function in Python is a reusable block of code designed to perform a specific task. It is defined using the def keyword. Parameters are the variable names specified in the function definition, while arguments are the actual values passed to the function when it is called. Functions help improve code reusability, modularity, and readability.",
+        "category": "Python",
+        "timestamp": "2027-01-01T19:57:18.485204",
+        "relevant_sources": [
+            "02_control_flow_and_data_structures.pdf"
+        ]
+    },
+    {
+        "id": 7,
+        "question": "what is object oriented programming oop in python explain the four main principles of oop",
+        "generated_answer": "I don't know based on the provided documents.",
+        "generated_sources": [],
+        "retrieved_sources": [
+            {
+                "source": "04_exceptions_classes_and_libraries.pdf",
+                "page": 12
+            },
+            {
+                "source": "04_exceptions_classes_and_libraries.pdf",
+                "page": 12
+            },
+            {
+                "source": "04_exceptions_classes_and_libraries.pdf",
+                "page": 12
+            },
+            {
+                "source": "02_control_flow_and_data_structures.pdf",
+                "page": 1
+            },
+            {
+                "source": "04_exceptions_classes_and_libraries.pdf",
+                "page": 21
+            }
+        ],
+        "expected_answer": "Object-oriented programming (OOP) is a programming approach that organizes code using classes and objects. Its four main principles are encapsulation, inheritance, polymorphism, and abstraction.",
+        "category": "Python",
+        "timestamp": "2027-01-01T20:00:22.705234",
+        "relevant_sources": [
+            "04_exceptions_classes_and_libraries.pdf"
+        ]
+    },
+    {
+        "id": 8,
+        "question": "what is exception handling in python and how do try except else and finally blocks work",
+        "generated_answer": "Exception handling in Python is the mechanism that lets a program detect and respond to error conditions (exceptions) without crashing. A **try** block contains the code that may raise an exception. If an exception occurs, Python looks for an **except** clause whose exception type matches the raised exception and executes that handler; if no matching handler is found, the exception propagates outward and, if unhandled, stops execution with an error message.  \n\nA **try** statement can include multiple **except** clauses, each handling a different exception type, and only the first matching handler is executed.  \n\nAn **else** clause is optional and must follow all except clauses. The code in the else block runs only when the try block completes **without** raising any exception, which keeps the protected code separate from code that should run only on successful execution.  \n\nThe provided documents do not contain information about the **finally** block, so I cannot describe its behavior based on the given sources.  \n\nIn summary, Python’s exception handling uses:\n\n1. **try** – executes code that may raise an exception.  \n2. **except** – catches and handles specific exceptions.  \n3. **else** – runs when no exception occurs in the try block.  \n\n(Details on **finally** are not available in the supplied context.)",
+        "generated_sources": [
+            {
+                "source": "04_exceptions_classes_and_libraries.pdf",
+                "page": 2
+            },
+            {
+                "source": "04_exceptions_classes_and_libraries.pdf",
+                "page": 2
+            },
+            {
+                "source": "04_exceptions_classes_and_libraries.pdf",
+                "page": 4
+            }
+        ],
+        "retrieved_sources": [
+            {
+                "source": "04_exceptions_classes_and_libraries.pdf",
+                "page": 2
+            },
+            {
+                "source": "04_exceptions_classes_and_libraries.pdf",
+                "page": 4
+            },
+            {
+                "source": "04_exceptions_classes_and_libraries.pdf",
+                "page": 2
+            },
+            {
+                "source": "04_exceptions_classes_and_libraries.pdf",
+                "page": 3
+            },
+            {
+                "source": "04_exceptions_classes_and_libraries.pdf",
+                "page": 3
+            }
+        ],
+        "expected_answer": "Exception handling in Python is used to manage runtime errors without abruptly terminating a program. The try block contains code that may raise an exception, the except block handles the exception, the else block executes when no exception occurs in the try block, and the finally block executes whether an exception occurs or not.",
+        "category": "Python",
+        "timestamp": "2027-01-01T20:00:44.671732",
+        "relevant_sources": [
+            "04_exceptions_classes_and_libraries.pdf"
+        ]
+    },
+    {
+        "id": 9,
+        "question": "what is machine learning and what are its three main types",
+        "generated_answer": "I don't know based on the provided documents.",
+        "generated_sources": [],
+        "retrieved_sources": [
+            {
+                "source": "01_supervised_learning.pdf",
+                "page": 108
+            },
+            {
+                "source": "01_supervised_learning.pdf",
+                "page": 188
+            },
+            {
+                "source": "01_supervised_learning.pdf",
+                "page": 109
+            },
+            {
+                "source": "01_supervised_learning.pdf",
+                "page": 45
+            },
+            {
+                "source": "05_practical_machine_learning.pdf",
+                "page": 9
+            }
+        ],
+        "expected_answer": "Machine Learning (ML) is a branch of artificial intelligence that enables computers to learn patterns from data and make predictions or decisions without being explicitly programmed for every task. Its three main types are:1. Supervised Learning: Learns from labeled data to predict outputs.2. Unsupervised Learning: Finds patterns or structures in unlabeled data.3. Reinforcement Learning: Learns through interactions with an environment using rewards and penalties.",
+        "category": "Machine Learning",
+        "timestamp": "2027-01-01T20:01:42.240589",
+        "relevant_sources": [
+            "01_supervised_learning.pdf",
+            "05_practical_machine_learning.pdf"
+        ]
+    },
+    {
+        "id": 10,
+        "question": "what is the difference between supervised learning and unsupervised learning explain with examples",
+        "generated_answer": "**Supervised learning** trains a model with **human‑annotated labels** so that it learns a direct mapping from inputs to known outputs.  \n*Example:* After a large language model is pretrained in a self‑supervised way, it is **fine‑tuned** on a specific task using labeled data (e.g., predicting the next word given the previous words – causal language modeling, or predicting a masked word – masked language modeling). This fine‑tuning is done in a supervised manner because the target labels are provided by humans【source:04_transformer_architecture.pdf, Page:3】.  \nOther supervised examples mentioned are classification and regression using nearest‑neighbor methods, where the training set contains discrete or continuous labels【source:01_supervised_learning.pdf, Page:71】.\n\n**Unsupervised learning** works with **unlabeled data** and tries to discover the underlying structure or patterns in the data.  \n*Example:* **Unsupervised nearest‑neighbors** algorithms (e.g., `NearestNeighbors`) find the closest training samples without using any label information; they serve as the basis for tasks such as manifold learning and spectral clustering【source:01_supervised_learning.pdf, Page:71】.  \nAnother unsupervised‑style technique is **label propagation**, where the similarity structure of unlabeled observations is used to spread existing class labels to the unlabeled points, relying on the data’s inherent geometry rather than explicit supervision【source:01_supervised_learning.pdf, Page:176】.\n\n**Key differences**\n\n| Aspect | Supervised Learning | Unsupervised Learning |\n|--------|--------------------|-----------------------|\n| **Data requirement** | Needs labeled examples (human‑annotated) | Uses only raw, unlabeled data |\n| **Goal** | Learn a mapping from inputs to known outputs (classification, regression, fine‑tuning) | Discover structure, clusters, or relationships in the data |\n| **Typical examples from the context** | Fine‑tuning a language model with human labels; classification/regression with nearest‑neighbor methods | Unsupervised nearest‑neighbors; label‑propagation based on similarity matrix |\n\nThus, supervised learning relies on explicit labels to guide the model, while unsupervised learning extracts patterns directly from the data without such labels.",
+        "generated_sources": [
+            {
+                "source": "04_transformer_architecture.pdf",
+                "page": 3
+            },
+            {
+                "source": "01_supervised_learning.pdf",
+                "page": 71
+            },
+            {
+                "source": "01_supervised_learning.pdf",
+                "page": 176
+            }
+        ],
+        "retrieved_sources": [
+            {
+                "source": "04_transformer_architecture.pdf",
+                "page": 3
+            },
+            {
+                "source": "01_supervised_learning.pdf",
+                "page": 174
+            },
+            {
+                "source": "01_supervised_learning.pdf",
+                "page": 176
+            },
+            {
+                "source": "01_supervised_learning.pdf",
+                "page": 71
+            },
+            {
+                "source": "01_supervised_learning.pdf",
+                "page": 71
+            }
+        ],
+        "expected_answer": "Supervised learning uses labeled datasets, where input data is provided along with the correct output, to train a model for prediction or classification. Examples include spam email detection and house price prediction.Unsupervised learning uses unlabeled datasets to discover hidden patterns, structures, or relationships without predefined output labels. Examples include customer segmentation using clustering and grouping similar documents.",
+        "category": "Machine Learning",
+        "timestamp": "2027-01-01T20:02:41.646954",
+        "relevant_sources": [
+            "01_supervised_learning.pdf"
+        ]
+    },
+    {
+        "id": 11,
+        "question": "what is overfitting and underfitting in machine learning how can they be prevented",
+        "generated_answer": "**Overfitting** occurs when a model obtains a high score on the training data but a low score on validation data, indicating that it has learned patterns that do not generalize to new data (high variance)【source:03_model_selection_and_evaluation.pdf, Page:99】.  \n\n**Underfitting** happens when both the training and validation scores are low, meaning the model is too simple to capture the underlying relationship in the data (high bias)【source:03_model_selection_and_evaluation.pdf, Page:99】.  \n\n**How to prevent them**\n\n* **Regularization** – applying regularization reduces variance and helps avoid overfitting.  \n* **More training data** – increasing the amount of data can lower variance and mitigate overfitting【source:03_model_selection_and_evaluation.pdf, Page:96】.  \n* **Proper hyper‑parameter tuning** – use validation curves or grid search to select hyper‑parameters that give the best validation score without over‑optimizing on the validation set【source:03_model_selection_and_evaluation.pdf, Page:97】.  \n* **Choose appropriate model complexity** – for SVMs, select suitable kernel functions and regularization terms to avoid over‑fitting when the number of features is large【source:01_supervised_learning.pdf, Page:45】.  \n* **Use separate test set** – after tuning on a validation set, evaluate the final model on an independent test set to obtain an unbiased estimate of generalization.",
+        "generated_sources": [
+            {
+                "source": "03_model_selection_and_evaluation.pdf",
+                "page": 99
+            },
+            {
+                "source": "03_model_selection_and_evaluation.pdf",
+                "page": 96
+            },
+            {
+                "source": "03_model_selection_and_evaluation.pdf",
+                "page": 97
+            },
+            {
+                "source": "01_supervised_learning.pdf",
+                "page": 45
+            }
+        ],
+        "retrieved_sources": [
+            {
+                "source": "03_model_selection_and_evaluation.pdf",
+                "page": 97
+            },
+            {
+                "source": "03_model_selection_and_evaluation.pdf",
+                "page": 99
+            },
+            {
+                "source": "01_supervised_learning.pdf",
+                "page": 45
+            },
+            {
+                "source": "03_training_neural_networks.pdf",
+                "page": 4
+            },
+            {
+                "source": "03_model_selection_and_evaluation.pdf",
+                "page": 96
+            }
+        ],
+        "expected_answer": "Overfitting occurs when a model learns the training data too closely, including noise, and performs poorly on unseen data. It can be reduced using regularization, cross-validation, dropout, pruning, and more training data.Underfitting occurs when a model is too simple to learn the underlying patterns in the training data, resulting in poor performance on both training and test data. It can be addressed by using a more complex model, adding relevant features, or training the model appropriately.",
+        "category": "Machine Learning",
+        "timestamp": "2027-01-01T20:03:35.467862",
+        "relevant_sources": [
+            "03_model_selection_and_evaluation.pdf",
+            "01_supervised_learning.pdf"
+        ]
+    },
+    {
+        "id": 12,
+        "question": "what is the difference between classification and regression in machine learning give examples of each",
+        "generated_answer": "Classification and regression are two different types of supervised‑learning tasks.  \n\n* **Classification** predicts a discrete (categorical) target variable.  For example, support‑vector machines can be used for classification, and decision trees are described as a method “used for classification and regression”【source:01_supervised_learning.pdf, Page:45】.  \n\n* **Regression** predicts a continuous (numeric) target variable.  Examples of regression methods in the documents are Support Vector Regression (SVR)【source:01_supervised_learning.pdf, Page:51】, Kernel Ridge Regression (KRR)【source:01_supervised_learning.pdf, Page:42】, and nearest‑neighbors regression such as KNeighborsRegressor【source:01_supervised_learning.pdf, Page:75】.  \n\nThus, classification deals with assigning items to classes (e.g., labeling emails as “spam” or “not spam”), while regression deals with estimating a real‑valued quantity (e.g., predicting house prices).",
+        "generated_sources": [
+            {
+                "source": "01_supervised_learning.pdf",
+                "page": 45
+            },
+            {
+                "source": "01_supervised_learning.pdf",
+                "page": 51
+            },
+            {
+                "source": "01_supervised_learning.pdf",
+                "page": 42
+            },
+            {
+                "source": "01_supervised_learning.pdf",
+                "page": 75
+            }
+        ],
+        "retrieved_sources": [
+            {
+                "source": "01_supervised_learning.pdf",
+                "page": 51
+            },
+            {
+                "source": "01_supervised_learning.pdf",
+                "page": 45
+            },
+            {
+                "source": "01_supervised_learning.pdf",
+                "page": 42
+            },
+            {
+                "source": "01_supervised_learning.pdf",
+                "page": 108
+            },
+            {
+                "source": "01_supervised_learning.pdf",
+                "page": 75
+            }
+        ],
+        "expected_answer": "Classification and regression are two types of supervised learning tasks. Classification predicts discrete categories or class labels, such as identifying an email as spam or not spam. Regression predicts continuous numerical values, such as estimating house prices, temperature, or salary. The main difference is that classification produces categorical outputs, while regression produces numerical outputs.",
+        "category": "Machine Learning",
+        "timestamp": "2027-01-01T20:04:20.178243",
+        "relevant_sources": [
+            "01_supervised_learning.pdf"
+        ]
+    },
+    {
+        "id": 13,
+        "question": "what is a confusion matrix in machine learning explain true positive true negative false positive and false negative",
+        "generated_answer": "A confusion matrix is a table that compares the predicted class of a classifier with the actual (observed) class. For a binary classification task it is arranged as follows:\n\n|                | Predicted Positive | Predicted Negative |\n|----------------|-------------------|-------------------|\n| **Actual Positive** | true positive (tp) – correct result | false negative (fn) – missing result |\n| **Actual Negative** | false positive (fp) – unexpected result | true negative (tn) – correct absence of result |\n\n- **True Positive (tp)**: the model predicts the positive class and the observation is also positive.  \n- **True Negative (tn)**: the model predicts the negative class and the observation is also negative.  \n- **False Positive (fp)**: the model predicts the positive class but the observation is negative (an unexpected result).  \n- **False Negative (fn)**: the model predicts the negative class but the observation is positive (a missing result).\n\nThese four counts can be extracted from a confusion matrix, e.g., `tn, fp, fn, tp = confusion_matrix(y_true, y_pred).ravel().tolist()`  and are defined in the binary‑classification table above .",
+        "generated_sources": [
+            {
+                "source": "03_model_selection_and_evaluation.pdf",
+                "page": 54
+            },
+            {
+                "source": "03_model_selection_and_evaluation.pdf",
+                "page": 59
+            }
+        ],
+        "retrieved_sources": [
+            {
+                "source": "05_practical_machine_learning.pdf",
+                "page": 14
+            },
+            {
+                "source": "03_model_selection_and_evaluation.pdf",
+                "page": 54
+            },
+            {
+                "source": "03_model_selection_and_evaluation.pdf",
+                "page": 59
+            },
+            {
+                "source": "03_model_selection_and_evaluation.pdf",
+                "page": 53
+            },
+            {
+                "source": "03_model_selection_and_evaluation.pdf",
+                "page": 69
+            }
+        ],
+        "expected_answer": "A confusion matrix is a table used to evaluate the performance of a classification model by comparing predicted labels with actual labels. It contains four outcomes:1. True Positive (TP): The model correctly predicts the positive class.2. True Negative (TN): The model correctly predicts the negative class.3. False Positive (FP): The model incorrectly predicts positive when the actual class is negative.4. False Negative (FN): The model incorrectly predicts negative when the actual class is positive.",
+        "category": "Machine Learning",
+        "timestamp": "2027-01-01T20:05:10.201562",
+        "relevant_sources": [
+            "03_model_selection_and_evaluation.pdf"
+        ]
+    },
+    {
+        "id": 14,
+        "question": "what is the difference between precision recall and f1score in machine learning",
+        "generated_answer": "Precision is the proportion of predicted‑positive samples that are actually positive (tp / (tp + fp)).  \nRecall (also called sensitivity) is the proportion of actual‑positive samples that are correctly identified (tp / (tp + fn)).  \n\nThe F‑score (or F1‑score when β = 1) combines precision and recall into a single number by taking their weighted harmonic mean:  \n\n\\[\nF_{\\beta}= \\frac{(1+\\beta^{2})\\;{\\rm precision}\\times{\\rm recall}}{\\beta^{2}\\;{\\rm precision}+{\\rm recall}}\n\\]\n\nFor β = 1 this reduces to the harmonic mean of precision and recall, giving equal weight to both.  \n\nThus, precision measures how many selected items are relevant, recall measures how many relevant items are selected, and the F1‑score summarizes the trade‑off between them.",
+        "generated_sources": [
+            {
+                "source": "03_model_selection_and_evaluation.pdf",
+                "page": 57
+            },
+            {
+                "source": "03_model_selection_and_evaluation.pdf",
+                "page": 60
+            }
+        ],
+        "retrieved_sources": [
+            {
+                "source": "03_model_selection_and_evaluation.pdf",
+                "page": 60
+            },
+            {
+                "source": "03_model_selection_and_evaluation.pdf",
+                "page": 57
+            },
+            {
+                "source": "03_model_selection_and_evaluation.pdf",
+                "page": 59
+            },
+            {
+                "source": "03_model_selection_and_evaluation.pdf",
+                "page": 58
+            },
+            {
+                "source": "03_model_selection_and_evaluation.pdf",
+                "page": 61
+            }
+        ],
+        "expected_answer": "Precision, recall, and F1-score are evaluation metrics used to measure the performance of classification models.1. Precision: Measures how many predicted positive cases are actually positive. Formula: TP / (TP + FP).2. Recall: Measures how many actual positive cases are correctly identified. Formula: TP / (TP + FN).3. F1-score: Represents the harmonic mean of precision and recall. Formula: 2 × (Precision × Recall) / (Precision + Recall).",
+        "category": "Machine Learning",
+        "timestamp": "2027-01-01T20:06:02.158239",
+        "relevant_sources": [
+            "03_model_selection_and_evaluation.pdf"
+        ]
+    },
+    {
+        "id": 15,
+        "question": "what is an artificial neural network ann and how does it work",
+        "generated_answer": "An artificial neural network (ANN) is a computational model built from layers of “neurons” (units) that transform input data into outputs.  In practice an ANN is implemented as an `nn.Module` that contains a sequence of layers and a `forward(input)` method that returns the network’s output .  \n\nDuring training the network first performs **forward propagation**, passing the input through each layer (linear weighted sums followed by non‑linear activation functions) to produce a prediction .  Then **backward propagation** computes the gradients of a loss function with respect to the network’s parameters (weights and biases) and updates those parameters (e.g., via SGD or Adam) so the network’s predictions improve over time .",
+        "generated_sources": [
+            {
+                "source": "01_introduction_to_neural_networks.pdf",
+                "page": 1
+            },
+            {
+                "source": "04_backpropagation_and_autograd.pdf",
+                "page": 7
+            },
+            {
+                "source": "04_backpropagation_and_autograd.pdf",
+                "page": 7
+            }
+        ],
+        "retrieved_sources": [
+            {
+                "source": "01_supervised_learning.pdf",
+                "page": 188
+            },
+            {
+                "source": "01_introduction_to_neural_networks.pdf",
+                "page": 1
+            },
+            {
+                "source": "01_supervised_learning.pdf",
+                "page": 192
+            },
+            {
+                "source": "01_supervised_learning.pdf",
+                "page": 189
+            },
+            {
+                "source": "04_backpropagation_and_autograd.pdf",
+                "page": 7
+            }
+        ],
+        "expected_answer": "An Artificial Neural Network (ANN) is a machine learning model inspired by the structure of the human brain. It consists of interconnected artificial neurons organized into input, hidden, and output layers. Each neuron receives inputs, applies weights and a bias, and passes the result through an activation function. During training, the network adjusts its weights and biases using backpropagation and an optimization algorithm to reduce prediction errors.",
+        "category": "Deep Learning",
+        "timestamp": "2027-01-01T20:06:53.566253",
+        "relevant_sources": [
+            "01_introduction_to_neural_networks.pdf",
+            "04_backpropagation_and_autograd.pdf"
+        ]
+    },
+    {
+        "id": 16,
+        "question": "what is an activation function in a neural network and why is it important explain with examples",
+        "generated_answer": "An activation function is the non‑linear function that a neuron applies to the weighted sum of its inputs before passing the result to the next layer. After each neuron computes a weighted linear summation, it “transforms the values … with a non‑linear activation function – like the hyperbolic tan function”.  \n\nWhy it matters: without a non‑linear activation, a network of stacked linear layers would collapse to a single linear transformation, limiting the model to only linear relationships. By inserting non‑linear activations, the network can approximate complex, non‑linear functions and thus solve more difficult classification or regression tasks.  \n\nExamples mentioned in the documents are:\n\n* **Hyperbolic tangent (tanh)** – a common activation that maps inputs to the range (‑1, 1). It is referenced as “the hyperbolic tan function” used in hidden layers and also appears as the “sigmoid kernel … known as hyperbolic tangent … often used as neuron activation function”.  \n\n* **Sigmoid (logistic) kernel** – described as “the sigmoid kernel is also known as hyperbolic tangent … often used as neuron activation function”.  \n\nThese activation functions introduce the essential non‑linearity that enables neural networks to learn and represent intricate patterns in data.",
+        "generated_sources": [
+            {
+                "source": "01_supervised_learning.pdf",
+                "page": 189
+            },
+            {
+                "source": "01_supervised_learning.pdf",
+                "page": 189
+            },
+            {
+                "source": "04_preprocessing_and_pipelines.pdf",
+                "page": 79
+            },
+            {
+                "source": "04_preprocessing_and_pipelines.pdf",
+                "page": 79
+            }
+        ],
+        "retrieved_sources": [
+            {
+                "source": "01_supervised_learning.pdf",
+                "page": 188
+            },
+            {
+                "source": "01_supervised_learning.pdf",
+                "page": 189
+            },
+            {
+                "source": "04_backpropagation_and_autograd.pdf",
+                "page": 2
+            },
+            {
+                "source": "04_preprocessing_and_pipelines.pdf",
+                "page": 79
+            },
+            {
+                "source": "02_unsupervised_learning.pdf",
+                "page": 114
+            }
+        ],
+        "expected_answer": "An activation function is a mathematical function applied to a neuron's weighted input and bias to determine its output. It introduces non-linearity into a neural network, allowing it to learn complex patterns and relationships. Common activation functions include:1. ReLU: Outputs zero for negative inputs and the input itself for positive inputs.2. Sigmoid: Maps values to a range between 0 and 1, commonly used for binary classification outputs.3. Tanh: Maps values to a range between -1 and 1.4. Softmax: Converts output scores into probabilities across multiple classes.",
+        "category": "Deep Learning",
+        "timestamp": "2027-01-01T20:07:37.336399",
+        "relevant_sources": [
+            "01_supervised_learning.pdf"
+        ]
+    },
+    {
+        "id": 17,
+        "question": "what is backpropagation in a neural network and how does it help in training a model",
+        "generated_answer": "Backpropagation is the step in which a neural network **traverses backward from the output**, computes the **derivatives of the error (loss) with respect to each parameter** (the gradients), and then uses those gradients to **adjust the parameters proportionally to the error**—typically via gradient‑descent updates. By repeatedly making a guess, measuring the loss, collecting these gradients, and updating the weights, backpropagation enables the network to learn from its mistakes and improve its predictions over successive training iterations.",
+        "generated_sources": [
+            {
+                "source": "04_backpropagation_and_autograd.pdf",
+                "page": 7
+            },
+            {
+                "source": "03_training_neural_networks.pdf",
+                "page": 1
+            }
+        ],
+        "retrieved_sources": [
+            {
+                "source": "04_backpropagation_and_autograd.pdf",
+                "page": 7
+            },
+            {
+                "source": "04_backpropagation_and_autograd.pdf",
+                "page": 7
+            },
+            {
+                "source": "01_supervised_learning.pdf",
+                "page": 188
+            },
+            {
+                "source": "03_training_neural_networks.pdf",
+                "page": 1
+            },
+            {
+                "source": "01_introduction_to_neural_networks.pdf",
+                "page": 1
+            }
+        ],
+        "expected_answer": "Backpropagation is an algorithm used to train neural networks by calculating the gradients of the loss function with respect to the network's weights and biases. It works by propagating the error backward from the output layer toward the input layer using the chain rule of calculus. These gradients are then used by an optimization algorithm, such as gradient descent, to update the weights and biases and reduce the model's prediction error.",
+        "category": "Deep Learning",
+        "timestamp": "2027-01-01T20:08:13.450698",
+        "relevant_sources": [
+            "04_backpropagation_and_autograd.pdf",
+            "03_training_neural_networks.pdf"
+        ]
+    },
+    {
+        "id": 18,
+        "question": "what is the difference between cnn and rnn in deep learning explain their applications",
+        "generated_answer": "**Difference**\n\n* **Convolutional Neural Networks (CNNs)** – built from convolutional layers that extract spatial patterns from data. They are designed to process grid‑like inputs (e.g., images) by applying the same filters across the whole input.  \n* **Recurrent Neural Networks (RNNs)** – built from recurrent layers that maintain a hidden state and process inputs sequentially over time steps. They are suited for data where order matters, such as text or time‑series.\n\n**Applications**\n\n* **CNNs** are commonly used for computer‑vision tasks such as image classification (e.g., ConvNeXT and ViT are mentioned for this purpose).  \n* **RNNs** are used for sequence modeling tasks; the example given is a character‑level language model (CharRNN) that maps RNN hidden states to outputs and applies a softmax for text generation.",
+        "generated_sources": [
+            {
+                "source": "03_word_embeddings.pdf",
+                "page": 11
+            },
+            {
+                "source": "05_cnn_and_rnn_fundamentals.pdf",
+                "page": 23
+            }
+        ],
+        "retrieved_sources": [
+            {
+                "source": "03_word_embeddings.pdf",
+                "page": 11
+            },
+            {
+                "source": "04_transformer_architecture.pdf",
+                "page": 7
+            },
+            {
+                "source": "05_cnn_and_rnn_fundamentals.pdf",
+                "page": 23
+            },
+            {
+                "source": "02_unsupervised_learning.pdf",
+                "page": 113
+            },
+            {
+                "source": "04_backpropagation_and_autograd.pdf",
+                "page": 13
+            }
+        ],
+        "expected_answer": "A Convolutional Neural Network (CNN) is a deep learning architecture primarily designed to process grid-like data, especially images. It uses convolutional layers to extract spatial features and is commonly used in image classification, object detection, and facial recognition.A Recurrent Neural Network (RNN) is designed to process sequential data by maintaining information from previous steps through hidden states. It is commonly used in sequence-related tasks such as text processing, language modeling, and time-series predictionThe main difference is that CNNs focus on spatial patterns, while RNNs focus on sequential and temporal relationships.",
+        "category": "Deep Learning",
+        "timestamp": "2027-01-01T20:08:39.243329",
+        "relevant_sources": [
+            "05_cnn_and_rnn_fundamentals.pdf",
+            "03_word_embeddings.pdf"
+        ]
+    },
+    {
+        "id": 19,
+        "question": "what is gradient descent in deep learning and how does the learning rate affect the training process",
+        "generated_answer": "Gradient descent is an optimization method used to train deep‑learning models by iteratively adjusting the model’s parameters in the direction that reduces the loss.  In the stochastic version (SGD), the true gradient of the loss is approximated by using a single training example (or a small batch) at each step, rather than the full dataset .\n\nThe learning rate is a hyper‑parameter that determines how large each update to the parameters will be.  It controls the step‑size in parameter space: a smaller learning rate makes the model learn more slowly, while a larger learning rate can cause rapid but potentially unstable or unpredictable training behavior .",
+        "generated_sources": [
+            {
+                "source": "01_supervised_learning.pdf",
+                "page": 69
+            },
+            {
+                "source": "03_training_neural_networks.pdf",
+                "page": 3
+            }
+        ],
+        "retrieved_sources": [
+            {
+                "source": "03_training_neural_networks.pdf",
+                "page": 5
+            },
+            {
+                "source": "01_supervised_learning.pdf",
+                "page": 69
+            },
+            {
+                "source": "04_backpropagation_and_autograd.pdf",
+                "page": 7
+            },
+            {
+                "source": "03_training_neural_networks.pdf",
+                "page": 3
+            },
+            {
+                "source": "01_supervised_learning.pdf",
+                "page": 70
+            }
+        ],
+        "expected_answer": "Gradient descent is an optimization algorithm used to minimize a model's loss function by updating its parameters in the direction opposite to the loss gradient. The learning rate controls the size of each parameter update. A learning rate that is too high may cause the model to overshoot the minimum or fail to converge, while a learning rate that is too low can make training very slow. Choosing an appropriate learning rate helps achieve stable and efficient model training.",
+        "category": "Deep Learning",
+        "timestamp": "2027-01-01T20:09:22.096825",
+        "relevant_sources": [
+            "03_training_neural_networks.pdf",
+            "01_supervised_learning.pdf"
+        ]
+    },
+    {
+        "id": 20,
+        "question": "what is a loss function in deep learning explain the difference between mean squared error mse and crossentropy loss",
+        "generated_answer": "A loss function is a routine that receives a pair *(output, target)* and returns a scalar that estimates how far the network’s output is from the desired target. During back‑propagation the gradients of this scalar are used to update the model parameters .\n\n**Mean‑Squared Error (MSE)**  \n- Computes the average of the squared differences between each predicted value and the corresponding true value.  \n- It is a regression‑oriented loss that penalises larger errors more heavily because the differences are squared ; also described as the “mean_squared_error” risk metric .\n\n**Cross‑Entropy Loss**  \n- Implemented in PyTorch as `nn.CrossEntropyLoss`, which internally combines a `LogSoftmax` layer with a `NLLLoss` (negative log‑likelihood) layer.  \n- It is used for classification tasks: the model’s raw output logits are first normalised to probabilities and then the negative log‑likelihood of the true class is computed .  \n- This loss measures how well the predicted probability distribution matches the true class labels (log loss) .\n\n**Key differences**  \n- **Purpose**: MSE measures squared error for continuous targets (regression); Cross‑Entropy measures the negative log‑likelihood for categorical targets (classification).  \n- **Formulation**: MSE averages squared differences; Cross‑Entropy first applies a softmax to obtain probabilities and then takes the negative log of the probability assigned to the correct class.  \n\nThus, while both are loss functions, they are suited to different types of prediction problems and have distinct mathematical definitions.",
+        "generated_sources": [
+            {
+                "source": "01_introduction_to_neural_networks.pdf",
+                "page": 5
+            },
+            {
+                "source": "01_introduction_to_neural_networks.pdf",
+                "page": 5
+            },
+            {
+                "source": "03_model_selection_and_evaluation.pdf",
+                "page": 87
+            },
+            {
+                "source": "03_training_neural_networks.pdf",
+                "page": 4
+            },
+            {
+                "source": "03_model_selection_and_evaluation.pdf",
+                "page": 66
+            }
+        ],
+        "retrieved_sources": [
+            {
+                "source": "01_introduction_to_neural_networks.pdf",
+                "page": 5
+            },
+            {
+                "source": "03_training_neural_networks.pdf",
+                "page": 4
+            },
+            {
+                "source": "03_model_selection_and_evaluation.pdf",
+                "page": 87
+            },
+            {
+                "source": "03_model_selection_and_evaluation.pdf",
+                "page": 66
+            },
+            {
+                "source": "03_model_selection_and_evaluation.pdf",
+                "page": 88
+            }
+        ],
+        "expected_answer": "A loss function measures the difference between a model's predicted output and the actual target value. It helps guide the training process by providing an error value that optimization algorithms try to minimize.- Mean Squared Error (MSE): Calculates the average of the squared differences between predicted and actual numerical values. It is commonly used for regression tasks.- Cross-Entropy Loss: Measures the difference between predicted probability distributions and actual class labels. It is commonly used for classification tasks.",
+        "category": "Deep Learning",
+        "timestamp": "2027-01-01T20:09:54.916652",
+        "relevant_sources": [
+            "01_introduction_to_neural_networks.pdf",
+            "03_training_neural_networks.pdf",
+            "03_model_selection_and_evaluation.pdf"
+        ]
+    },
+    {
+        "id": 21,
+        "question": "what is natural language processing nlp and what are its major applications",
+        "generated_answer": "Natural Language Processing (NLP) is the broader field focused on enabling computers to understand, interpret, and generate human language. Its major applications include techniques and tasks such as sentiment analysis, named entity recognition, and machine translation.",
+        "generated_sources": [
+            {
+                "source": "01_introduction_to_nlp.pdf",
+                "page": 2
+            }
+        ],
+        "retrieved_sources": [
+            {
+                "source": "01_introduction_to_nlp.pdf",
+                "page": 2
+            },
+            {
+                "source": "01_introduction_to_nlp.pdf",
+                "page": 8
+            },
+            {
+                "source": "01_introduction_to_nlp.pdf",
+                "page": 3
+            },
+            {
+                "source": "05_attention_mechanism.pdf",
+                "page": 11
+            },
+            {
+                "source": "05_cnn_and_rnn_fundamentals.pdf",
+                "page": 16
+            }
+        ],
+        "expected_answer": "Natural Language Processing (NLP) is a branch of artificial intelligence that enables computers to understand, interpret, process, and generate human language. It combines techniques from computer science, linguistics, and machine learning. Major applications include machine translation, sentiment analysis, text classification, chatbots, speech recognition, information extraction, and text summarization.",
+        "category": "NLP",
+        "timestamp": "2027-01-01T20:10:32.703154",
+        "relevant_sources": [
+            "01_introduction_to_nlp.pdf"
+        ]
+    },
+    {
+        "id": 22,
+        "question": "what is tokenization in nlp and what are the differences between word tokenization and sentence tokenization",
+        "generated_answer": "Tokenization is the process of breaking raw text into smaller units called tokens so that a model can work with them. In the examples given, tokenizers split the text into words, subwords, or characters, each of which is then assigned an identifier that the model uses .\n\n**Word‑based tokenization**  \n- Splits the text at word boundaries, often simply by using whitespace (e.g., Python’s `split()` function).  \n- Produces one token per word.  \n- Can be extended with extra rules for punctuation, which may increase the size of the vocabulary because each distinct word (and punctuation variant) receives its own ID .\n\n**Sentence tokenization**  \n- The provided documents do not contain information about sentence tokenization, so I cannot answer that part based on the given sources.  \n\nTherefore, tokenization refers to converting text into tokens, and word tokenization specifically creates tokens at word boundaries, whereas details about sentence tokenization are not available in the supplied material.",
+        "generated_sources": [
+            {
+                "source": "02_text_tokenization.pdf",
+                "page": 2
+            },
+            {
+                "source": "02_text_tokenization.pdf",
+                "page": 3
+            }
+        ],
+        "retrieved_sources": [
+            {
+                "source": "02_text_tokenization.pdf",
+                "page": 2
+            },
+            {
+                "source": "02_text_tokenization.pdf",
+                "page": 3
+            },
+            {
+                "source": "02_text_tokenization.pdf",
+                "page": 5
+            },
+            {
+                "source": "02_text_tokenization.pdf",
+                "page": 4
+            },
+            {
+                "source": "02_text_tokenization.pdf",
+                "page": 4
+            }
+        ],
+        "expected_answer": "Tokenization is the process of breaking text into smaller units called tokens, which can be words, subwords, or sentences. Word tokenization splits text into individual words or word-like units, while sentence tokenization divides a paragraph or document into individual sentences. Tokenization is an important preprocessing step in NLP because it helps convert raw text into structured units for further processing and analysis.",
+        "category": "NLP",
+        "timestamp": "2027-01-01T20:11:02.911543",
+        "relevant_sources": [
+            "02_text_tokenization.pdf"
+        ]
+    },
+    {
+        "id": 23,
+        "question": "what are stop words in nlp and why are they removed during text preprocessing",
+        "generated_answer": "Stop words are common words such as “and”, “the”, “him”, etc., that are assumed to carry little informative value about the content of a text. They are often removed during preprocessing so they are not mistakenly treated as useful features for prediction.",
+        "generated_sources": [
+            {
+                "source": "04_preprocessing_and_pipelines.pdf",
+                "page": 19
+            }
+        ],
+        "retrieved_sources": [
+            {
+                "source": "04_preprocessing_and_pipelines.pdf",
+                "page": 19
+            },
+            {
+                "source": "04_preprocessing_and_pipelines.pdf",
+                "page": 20
+            },
+            {
+                "source": "04_preprocessing_and_pipelines.pdf",
+                "page": 19
+            },
+            {
+                "source": "02_text_tokenization.pdf",
+                "page": 3
+            },
+            {
+                "source": "01_supervised_learning.pdf",
+                "page": 66
+            }
+        ],
+        "expected_answer": "Stop words are commonly occurring words in a language, such as 'the', 'is', 'an', and 'of', that often carry limited information for certain NLP tasks. They may be removed during text preprocessing to reduce text size, eliminate less informative terms, and improve processing efficiency. However, stop-word removal is task-dependent because some common words are important for understanding context and meaning.",
+        "category": "NLP",
+        "timestamp": "2027-01-01T20:11:33.937487",
+        "relevant_sources": [
+            "04_preprocessing_and_pipelines.pdf"
+        ]
+    },
+    {
+        "id": 24,
+        "question": "what is the difference between stemming and lemmatization in nlp",
+        "generated_answer": "I don't know based on the provided documents.",
+        "generated_sources": [],
+        "retrieved_sources": [
+            {
+                "source": "01_introduction_to_nlp.pdf",
+                "page": 2
+            },
+            {
+                "source": "03_word_embeddings.pdf",
+                "page": 3
+            },
+            {
+                "source": "02_text_tokenization.pdf",
+                "page": 5
+            },
+            {
+                "source": "02_text_tokenization.pdf",
+                "page": 3
+            },
+            {
+                "source": "02_text_tokenization.pdf",
+                "page": 2
+            }
+        ],
+        "expected_answer": "Stemming and lemmatization are text normalization techniques used in NLP to reduce words to a base form.- Stemming: Removes prefixes or suffixes using heuristic rules to produce a root-like form, which may not be a valid word. For example, 'studies' may become 'studi'.- Lemmatization: Uses vocabulary and linguistic analysis to convert a word into its meaningful dictionary base form (lemma). For example, 'running' becomes 'run' and 'better' becomes 'good'.",
+        "category": "NLP",
+        "timestamp": "2027-01-01T20:13:01.905461",
+        "relevant_sources": []
+    },
+    {
+        "id": 25,
+        "question": "what are word embeddings in nlp and how do word2vec and glove represent words",
+        "generated_answer": "I don't know based on the provided documents.",
+        "generated_sources": [],
+        "retrieved_sources": [
+            {
+                "source": "02_text_tokenization.pdf",
+                "page": 1
+            },
+            {
+                "source": "04_preprocessing_and_pipelines.pdf",
+                "page": 17
+            },
+            {
+                "source": "01_introduction_to_nlp.pdf",
+                "page": 1
+            },
+            {
+                "source": "02_text_tokenization.pdf",
+                "page": 3
+            },
+            {
+                "source": "04_preprocessing_and_pipelines.pdf",
+                "page": 23
+            }
+        ],
+        "expected_answer": "Word embeddings are numerical vector representations of words that capture semantic and sometimes syntactic relationships between them. They allow machine learning models to process textual data and identify similarities between words.- Word2Vec: Learns word vectors from surrounding word contexts using architectures such as Continuous Bag of Words (CBOW) and Skip-gram.- GloVe: Learns word vectors by using global word co-occurrence statistics from a corpus.",
+        "category": "NLP",
+        "timestamp": "2027-01-01T20:15:37.343095",
+        "relevant_sources": [
+            "03_word_embeddings.pdf"
+        ]
+    },
+    {
+        "id": 26,
+        "question": "what is generative ai and how is it different from traditional machine learning",
+        "generated_answer": "Generative AI refers to systems that create new, coherent, and context‑relevant output (such as text) from a prompt or input.  For example, GPT‑2 is a decoder‑only model that has been pretrained on large amounts of text and can generate convincing text given a prompt, even handling other NLP tasks without explicit training .\n\nIn contrast, many traditional machine‑learning models are built for understanding existing input rather than producing new content.  Encoder‑only models are typically used for tasks that require input comprehension, such as sentence classification or named‑entity recognition, while decoder‑only models are specifically suited for generative tasks like text generation .",
+        "generated_sources": [
+            {
+                "source": "03_word_embeddings.pdf",
+                "page": 4
+            },
+            {
+                "source": "04_transformer_architecture.pdf",
+                "page": 7
+            }
+        ],
+        "retrieved_sources": [
+            {
+                "source": "03_word_embeddings.pdf",
+                "page": 4
+            },
+            {
+                "source": "03_word_embeddings.pdf",
+                "page": 2
+            },
+            {
+                "source": "04_transformer_architecture.pdf",
+                "page": 7
+            },
+            {
+                "source": "04_transformer_architecture.pdf",
+                "page": 3
+            },
+            {
+                "source": "04_retrieval_and_memory.pdf",
+                "page": 41
+            }
+        ],
+        "expected_answer": "Generative AI is a branch of artificial intelligence that uses models to generate new content, such as text, images, audio, video, and code, based on patterns learned from training data.Traditional Machine Learning primarily focuses on tasks such as classification, prediction, and identifying patterns in existing data. Generative AI focuses on creating new data or content, while traditional ML often focuses on analyzing or predicting outcomes from data.",
+        "category": "Generative AI & RAG",
+        "timestamp": "2027-01-01T20:16:12.735931",
+        "relevant_sources": [
+            "03_word_embeddings.pdf",
+            "04_transformer_architecture.pdf"
+        ]
+    },
+    {
+        "id": 27,
+        "question": "what is a large language model llm and how does it generate humanlike text",
+        "generated_answer": "A Large Language Model (LLM) is a massive, data‑rich subset of Natural Language Processing models that uses a decoder‑only architecture (e.g., GPT, Llama) to predict the next token in a sequence.  By pre‑training on vast amounts of text to learn next‑token prediction and then fine‑tuning (instruction tuning) to follow user instructions, the model acquires the ability to generate coherent, context‑appropriate language that reads like human‑written text.",
+        "generated_sources": [
+            {
+                "source": "01_introduction_to_nlp.pdf",
+                "page": 2
+            },
+            {
+                "source": "05_attention_mechanism.pdf",
+                "page": 3
+            }
+        ],
+        "retrieved_sources": [
+            {
+                "source": "01_introduction_to_nlp.pdf",
+                "page": 2
+            },
+            {
+                "source": "05_attention_mechanism.pdf",
+                "page": 3
+            },
+            {
+                "source": "03_word_embeddings.pdf",
+                "page": 3
+            },
+            {
+                "source": "03_word_embeddings.pdf",
+                "page": 3
+            },
+            {
+                "source": "05_attention_mechanism.pdf",
+                "page": 4
+            }
+        ],
+        "expected_answer": "A Large Language Model (LLM) is an AI model trained on large amounts of text data to understand and generate human language. It uses neural network architectures, commonly Transformers, to learn patterns, relationships, and context between words or tokens. When given a prompt, an LLM predicts the next token based on the preceding context and repeatedly generates tokens to produce a response.",
+        "category": "Generative AI & RAG",
+        "timestamp": "2027-01-01T20:16:43.702689",
+        "relevant_sources": [
+            "01_introduction_to_nlp.pdf",
+            "05_attention_mechanism.pdf"
+        ]
+    },
+    {
+        "id": 28,
+        "question": "what is retrievalaugmented generation rag and why is it used in large language model applications",
+        "generated_answer": "Retrieval‑augmented generation (RAG) is a pattern in which a language model first **retrieves** relevant pieces of external data (e.g., documents, database records, or recent news) at inference time and then **generates** its response using that retrieved context.  In practice, a RAG system combines a retrieval component (often a vector store or search index) with a generative LLM so that the model can answer questions with up‑to‑date, private, or domain‑specific information that may not be present in its pre‑training data.\n\nIt is used in large‑language‑model applications because it:\n\n* Gives the model access to information that was not included in its original training set (e.g., recent events, proprietary documents).  \n* Improves factual grounding and reduces hallucinations by anchoring the generation in retrieved evidence.  \n* Allows the system to handle very large corpora efficiently, retrieving only the most relevant chunks at query time and keeping the LLM’s context size manageable.  \n\nThese benefits make RAG especially valuable for sophisticated question‑answering chatbots and other applications that require accurate, up‑to‑date, or domain‑specific answers.",
+        "generated_sources": [
+            {
+                "source": "01_rag_fundamentals.pdf",
+                "page": 1
+            }
+        ],
+        "retrieved_sources": [
+            {
+                "source": "05_attention_mechanism.pdf",
+                "page": 3
+            },
+            {
+                "source": "03_agentic_rag.pdf",
+                "page": 27
+            },
+            {
+                "source": "01_rag_fundamentals.pdf",
+                "page": 1
+            },
+            {
+                "source": "01_rag_fundamentals.pdf",
+                "page": 1
+            },
+            {
+                "source": "05_attention_mechanism.pdf",
+                "page": 3
+            }
+        ],
+        "expected_answer": "Retrieval-Augmented Generation (RAG) is an AI architecture that combines information retrieval with text generation. It retrieves relevant information from an external knowledge source based on a user's query and provides that information as context to a Large Language Model (LLM). The LLM then generates an answer using the retrieved context.RAG is used to provide more relevant, context-specific, and up-to-date answers, reduce dependence on information stored in the model's training data, and help reduce hallucinations.",
+        "category": "Generative AI & RAG",
+        "timestamp": "2027-01-01T20:17:15.755650",
+        "relevant_sources": [
+            "01_rag_fundamentals.pdf",
+            "03_agentic_rag.pdf"
+        ]
+    },
+    {
+        "id": 29,
+        "question": "what is a vector database and how does it help in a retrievalaugmented generation rag system",
+        "generated_answer": "A vector database (often called a vector store) is a storage system that holds the numerical embedding vectors created from documents. By indexing these vectors, the system can quickly perform similarity searches—finding the chunks or documents whose embeddings are closest to a query embedding. In a retrieval‑augmented generation (RAG) pipeline, the vector store is wrapped as a retriever that supplies the most relevant passages to the LLM, allowing the model to generate answers that are grounded in the retrieved content.  \n\n**Sources**  \n-  – “Index chunks in a vector store and query by similarity. Wrap the store as a retriever.”  \n-  – “VectorStoreRetriever supports search types of ‘similarity’ … You can use retrievers … combine a question with retrieved context in a prompt for an LLM.”  \n-  – Describes vectorization as “turning a collection of text documents into numerical feature vectors.”",
+        "generated_sources": [
+            {
+                "source": "01_rag_fundamentals.pdf",
+                "page": 36
+            },
+            {
+                "source": "01_rag_fundamentals.pdf",
+                "page": 49
+            },
+            {
+                "source": "04_preprocessing_and_pipelines.pdf",
+                "page": 17
+            }
+        ],
+        "retrieved_sources": [
+            {
+                "source": "03_agentic_rag.pdf",
+                "page": 27
+            },
+            {
+                "source": "01_rag_fundamentals.pdf",
+                "page": 36
+            },
+            {
+                "source": "04_preprocessing_and_pipelines.pdf",
+                "page": 17
+            },
+            {
+                "source": "01_rag_fundamentals.pdf",
+                "page": 49
+            },
+            {
+                "source": "04_retrieval_and_memory.pdf",
+                "page": 39
+            }
+        ],
+        "expected_answer": "A vector database stores and manages numerical vector representations (embeddings) of data such as text, images, and documents. In a RAG system, documents are converted into embeddings and stored in the vector database. When a user submits a query, it is also converted into an embedding. The database searches for similar vectors to retrieve relevant document chunks, which are then provided as context to the LLM to generate an answer.Vector databases enable efficient similarity search and semantic retrieval, helping RAG systems find relevant information based on meaning rather than exact keyword matches.",
+        "category": "Generative AI & RAG",
+        "timestamp": "2027-01-01T20:17:54.972651",
+        "relevant_sources": [
+            "01_rag_fundamentals.pdf",
+            "04_preprocessing_and_pipelines.pdf"
+        ]
+    },
+    {
+        "id": 30,
+        "question": "what is the difference between a traditional rag system and an agentic rag system",
+        "generated_answer": "A traditional RAG system follows a fixed “retrieve‑then‑generate” pipeline: the user query is sent to a retriever, the retrieved chunks are passed straight to the language model, and the model produces an answer.  \n\nAn **agentic RAG system** inserts an autonomous agent (or a hierarchy of sub‑agents) that can decide *how* and *when* to retrieve, apply skills, grade the evidence, and synthesize the response.  The agent can:\n\n* Choose which index or retrieval tool to use (skills‑guided retrieval)  \n* Run a grader sub‑agent with rubric‑based grounding  \n* Stream and chunk documents, delegate analysis to sub‑agents, and synthesize a final answer with links to sources  \n\nThus, agentic RAG adds orchestration, decision‑making, and modular sub‑agents on top of the basic retrieval‑generation flow.  \n\n**Sources**  \n- “RAG patterns Deep Agents allows you to orchestrate retrieval, analysis, and synthesis… Skills‑guided retrieval… Rubric‑checked grounding” – 01_rag_fundamentals.pdf, Page 1.  \n- “Build an agentic RAG system that can decide when to use the retriever tool” – 03_agentic_rag.pdf, Page 27.",
+        "generated_sources": [
+            {
+                "source": "01_rag_fundamentals.pdf",
+                "page": 1
+            },
+            {
+                "source": "03_agentic_rag.pdf",
+                "page": 27
+            }
+        ],
+        "retrieved_sources": [
+            {
+                "source": "01_rag_fundamentals.pdf",
+                "page": 22
+            },
+            {
+                "source": "01_rag_fundamentals.pdf",
+                "page": 1
+            },
+            {
+                "source": "01_rag_fundamentals.pdf",
+                "page": 16
+            },
+            {
+                "source": "03_agentic_rag.pdf",
+                "page": 27
+            },
+            {
+                "source": "04_retrieval_and_memory.pdf",
+                "page": 1
+            }
+        ],
+        "expected_answer": "A traditional RAG system follows a relatively fixed workflow: it retrieves relevant documents based on a user query and passes the retrieved context to an LLM to generate an answer.An Agentic RAG system uses AI agents to make decisions during the retrieval and generation process. It can analyze queries, select tools, perform multiple retrieval steps, evaluate retrieved information, and refine its search when necessary.The main difference is that traditional RAG generally follows a predefined retrieval pipeline, whereas Agentic RAG provides more dynamic, decision-making, and adaptive retrieval capabilities.",
+        "category": "Generative AI & RAG",
+        "timestamp": "2027-01-01T20:18:41.358938",
+        "relevant_sources": [
+            "01_rag_fundamentals.pdf",
+            "03_agentic_rag.pdf"
+        ]
+    },
+    {
+        "id": 31,
+        "question": "what is python",
+        "generated_answer": "I don't know based on the provided documents.",
+        "generated_sources": [],
+        "retrieved_sources": [
+            {
+                "source": "04_exceptions_classes_and_libraries.pdf",
+                "page": 12
+            },
+            {
+                "source": "01_python_fundamentals.pdf",
+                "page": 4
+            },
+            {
+                "source": "03_modules_and_io.pdf",
+                "page": 1
+            },
+            {
+                "source": "01_python_fundamentals.pdf",
+                "page": 1
+            },
+            {
+                "source": "01_python_fundamentals.pdf",
+                "page": 4
+            }
+        ],
+        "expected_answer": "",
+        "category": "",
+        "timestamp": "2027-01-02T14:38:21.631383"
+    },
+    {
+        "id": 32,
+        "question": "what is python",
+        "generated_answer": "Python is an interpreted programming language whose interpreter can read and execute commands interactively (when connected to a terminal) or run scripts from files.",
+        "generated_sources": [
+            {
+                "source": "01_python_fundamentals.pdf",
+                "page": 1
+            }
+        ],
+        "retrieved_sources": [
+            {
+                "source": "04_exceptions_classes_and_libraries.pdf",
+                "page": 12
+            },
+            {
+                "source": "01_python_fundamentals.pdf",
+                "page": 4
+            },
+            {
+                "source": "03_modules_and_io.pdf",
+                "page": 1
+            },
+            {
+                "source": "01_python_fundamentals.pdf",
+                "page": 1
+            },
+            {
+                "source": "01_python_fundamentals.pdf",
+                "page": 4
+            }
+        ],
+        "expected_answer": "",
+        "category": "",
+        "timestamp": "2027-01-02T14:38:32.842913"
+    },
+    {
+        "id": 33,
+        "question": "what is java",
+        "generated_answer": "I don't know based on the provided documents.",
+        "generated_sources": [],
+        "retrieved_sources": [
+            {
+                "source": "03_modules_and_io.pdf",
+                "page": 10
+            },
+            {
+                "source": "01_supervised_learning.pdf",
+                "page": 109
+            },
+            {
+                "source": "02_control_flow_and_data_structures.pdf",
+                "page": 26
+            },
+            {
+                "source": "02_rag_architecture.pdf",
+                "page": 7
+            },
+            {
+                "source": "02_rag_architecture.pdf",
+                "page": 6
+            }
+        ],
+        "expected_answer": "",
+        "category": "",
+        "timestamp": "2027-01-02T14:40:08.265053"
+    }
+]

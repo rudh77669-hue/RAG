@@ -1,0 +1,159 @@
+{
+    "total_questions": 30,
+    "evaluated_questions": 29,
+    "successful_retrievals": 28,
+    "failed_retrievals": 1,
+    "retrieval_hit_at_5": 96.55,
+    "individual_results": [
+        {
+            "id": 1,
+            "question": "what is python and what are its main features",
+            "retrieval_hit": true
+        },
+        {
+            "id": 2,
+            "question": "what are python variables and how does variable assignment work in python",
+            "retrieval_hit": true
+        },
+        {
+            "id": 3,
+            "question": "what are the different builtin data types available in python explain with examples",
+            "retrieval_hit": true
+        },
+        {
+            "id": 4,
+            "question": "what is the difference between a list and a tuple in python",
+            "retrieval_hit": true
+        },
+        {
+            "id": 5,
+            "question": "what is the difference between break continue and pass statements in python",
+            "retrieval_hit": true
+        },
+        {
+            "id": 6,
+            "question": "what are python functions and what is the difference between parameters and arguments",
+            "retrieval_hit": true
+        },
+        {
+            "id": 7,
+            "question": "what is object oriented programming oop in python explain the four main principles of oop",
+            "retrieval_hit": true
+        },
+        {
+            "id": 8,
+            "question": "what is exception handling in python and how do try except else and finally blocks work",
+            "retrieval_hit": true
+        },
+        {
+            "id": 9,
+            "question": "what is machine learning and what are its three main types",
+            "retrieval_hit": true
+        },
+        {
+            "id": 10,
+            "question": "what is the difference between supervised learning and unsupervised learning explain with examples",
+            "retrieval_hit": true
+        },
+        {
+            "id": 11,
+            "question": "what is overfitting and underfitting in machine learning how can they be prevented",
+            "retrieval_hit": true
+        },
+        {
+            "id": 12,
+            "question": "what is the difference between classification and regression in machine learning give examples of each",
+            "retrieval_hit": true
+        },
+        {
+            "id": 13,
+            "question": "what is a confusion matrix in machine learning explain true positive true negative false positive and false negative",
+            "retrieval_hit": true
+        },
+        {
+            "id": 14,
+            "question": "what is the difference between precision recall and f1score in machine learning",
+            "retrieval_hit": true
+        },
+        {
+            "id": 15,
+            "question": "what is an artificial neural network ann and how does it work",
+            "retrieval_hit": true
+        },
+        {
+            "id": 16,
+            "question": "what is an activation function in a neural network and why is it important explain with examples",
+            "retrieval_hit": true
+        },
+        {
+            "id": 17,
+            "question": "what is backpropagation in a neural network and how does it help in training a model",
+            "retrieval_hit": true
+        },
+        {
+            "id": 18,
+            "question": "what is the difference between cnn and rnn in deep learning explain their applications",
+            "retrieval_hit": true
+        },
+        {
+            "id": 19,
+            "question": "what is gradient descent in deep learning and how does the learning rate affect the training process",
+            "retrieval_hit": true
+        },
+        {
+            "id": 20,
+            "question": "what is a loss function in deep learning explain the difference between mean squared error mse and crossentropy loss",
+            "retrieval_hit": true
+        },
+        {
+            "id": 21,
+            "question": "what is natural language processing nlp and what are its major applications",
+            "retrieval_hit": true
+        },
+        {
+            "id": 22,
+            "question": "what is tokenization in nlp and what are the differences between word tokenization and sentence tokenization",
+            "retrieval_hit": true
+        },
+        {
+            "id": 23,
+            "question": "what are stop words in nlp and why are they removed during text preprocessing",
+            "retrieval_hit": true
+        },
+        {
+            "id": 24,
+            "question": "what is the difference between stemming and lemmatization in nlp",
+            "retrieval_hit": null
+        },
+        {
+            "id": 25,
+            "question": "what are word embeddings in nlp and how do word2vec and glove represent words",
+            "retrieval_hit": false
+        },
+        {
+            "id": 26,
+            "question": "what is generative ai and how is it different from traditional machine learning",
+            "retrieval_hit": true
+        },
+        {
+            "id": 27,
+            "question": "what is a large language model llm and how does it generate humanlike text",
+            "retrieval_hit": true
+        },
+        {
+            "id": 28,
+            "question": "what is retrievalaugmented generation rag and why is it used in large language model applications",
+            "retrieval_hit": true
+        },
+        {
+            "id": 29,
+            "question": "what is a vector database and how does it help in a retrievalaugmented generation rag system",
+            "retrieval_hit": true
+        },
+        {
+            "id": 30,
+            "question": "what is the difference between a traditional rag system and an agentic rag system",
+            "retrieval_hit": true
+        }
+    ]
+}
