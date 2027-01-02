@@ -21,19 +21,20 @@ When a user asks a question, the system:
 
 The system is designed to avoid answering from general model knowledge when the required information is not present in the retrieved context.
 
+
 ## Dataset Details
 
 I used 25 PDF documents to build the knowledge base.
-----------------------------------------------
- Category                 Pages     Chunks 
--------------------------------------------- 
- Python                     106        290 
- Machine Learning           609      1,254 
- Deep Learning              105        178 
- NLP & Transformers          51         98 
- Generative AI & RAG        169        285 
- **Total**            **1,040**  **2,105** 
----------------------------------------------
+
+| Category            | Pages     | Chunks    |
+|---------------------|----------:|----------:|
+| Python              | 106       | 290       |
+| Machine Learning    | 609       | 1,254     |
+| Deep Learning       | 105       | 178       |
+| NLP & Transformers  | 51        | 98        |
+| Generative AI & RAG | 169       | 285       |
+| **Total**           | **1,040** | **2,105** |
+
 ## Technologies Used
 
 - **Python:** Main programming language.
@@ -48,118 +49,94 @@ I used 25 PDF documents to build the knowledge base.
 
 ## Project Structure
 
-
+```text
 RAG-Answer-Quality-Lab/
-|
-│   .env.example
-│   .gitignore
-│   app.py
-│   data_load.py
-│   data_preprocessing.py
-│   README.md
-│   requirements.txt
-│   vectorstoring.py
-
+│
+├── .env.example
+├── .gitignore
+├── app.py
+├── data_load.py
+├── data_preprocessing.py
+├── README.md
+├── requirements.txt
+├── vectorstoring.py
+│
 ├── screenshots/
-│   └── rag-application.png  
+│   ├── rag-application1.png
+│   └── rag-application2.png
+│
+├── data/
+│   ├── documents/
+│   │   ├── deep_learning/
+│   │   ├── generative_ai_rag/
+│   │   ├── machine_learning/
+│   │   ├── nlp_transformers/
+│   │   └── python/
+│   │
+│   └── processed/
+│       ├── clean_deep_learning.json
+│       ├── clean_generative_ai_rag.json
+│       ├── clean_machine_learning.json
+│       ├── clean_nlp_transformer.json
+│       └── clean_python_doc.json
+│
+├── database/
+│   └── vectorstore/
+│       ├── index.faiss
+│       └── index.pkl
+│
+├── evaluation/
+│   ├── evaluate.py
+│   ├── evaluation_results.json
+│   ├── eval_dataset.json
+│   ├── failure_analysis.md
+│   ├── faithfulness.py
+│   ├── faithfulness_results.json
+│   └── results.md
+│
+└── templates/
+    └── index.html
+```
 
-├───data
-│   ├───documents
-│   │   ├───deep_learning
-│   │   │       01_introduction_to_neural_networks.pdf
-│   │   │       02_tensors_and_tensor_operations.pdf
-│   │   │       03_training_neural_networks.pdf
-│   │   │       04_backpropagation_and_autograd.pdf
-│   │   │       05_cnn_and_rnn_fundamentals.pdf
-│   │   │       
-│   │   ├───generative_ai_rag
-│   │   │       01_rag_fundamentals.pdf
-│   │   │       02_rag_architecture.pdf
-│   │   │       03_agentic_rag.pdf
-│   │   │       04_retrieval_and_memory.pdf
-│   │   │       05_advanced_rag_concepts.pdf
-│   │   │       
-│   │   ├───machine_learning
-│   │   │       01_supervised_learning.pdf
-│   │   │       02_unsupervised_learning.pdf
-│   │   │       03_model_selection_and_evaluation.pdf
-│   │   │       04_preprocessing_and_pipelines.pdf
-│   │   │       05_practical_machine_learning.pdf
-│   │   │       
-│   │   ├───nlp_transformers
-│   │   │       01_introduction_to_nlp.pdf
-│   │   │       02_text_tokenization.pdf
-│   │   │       03_word_embeddings.pdf
-│   │   │       04_transformer_architecture.pdf
-│   │   │       05_attention_mechanism.pdf
-│   │   │       
-│   │   └───python
-│   │           01_python_fundamentals.pdf
-│   │           02_control_flow_and_data_structures.pdf
-│   │           03_modules_and_io.pdf
-│   │           04_exceptions_classes_and_libraries.pdf
-│   │           05_packages_and_floating_point.pdf
-│   │           
-│   └───processed
-│           clean_deep_learning.json
-│           clean_generative_ai_rag.json
-│           clean_machine_learning.json
-│           clean_nlp_transformer.json
-│           clean_python_doc.json
-│           
-├───database
-│   └───vectorstore
-│           index.faiss
-│           index.pkl
-│           
-├───evaluation
-│       evaluate.py
-│       evaluation_results.json
-│       eval_dataset.json
-│       failure_analysis.md
-│       faithfulness.py
-│       faithfulness_results.json
-│       results.md
-│       
-└───templates
-        index.html
 
 ## Running the Project Locally
 
 ### 1. Clone the repository
-
-git clone https://github.com/YOUR_USERNAME/RAG-Answer-Quality-Lab.git
+```bash
+git clone https://github.com/rudh77669-hue/RAG-Answer-Quality-Lab.git
 cd RAG-Answer-Quality-Lab
-
+```
 ### 2. Create a virtual environment
-
+```bash
 python -m venv venv
-
+```
 Activate it on Windows:
-
+```bash
 venv\Scripts\activate
-
+```
 ### 3. Install the required packages
-
+```bash
 pip install -r requirements.txt
-
+```
 ### 4. Set up the API key
 
 Create a `.env` file in the project root and add your Groq API key:
 env
+```bash
 GROQ_API_KEY=your_groq_api_key
-
+```
 ### 5. Prepare the vector database
 
 If the FAISS database is not already available, run the document preprocessing script:
-
+```bash
 python vectorstoring.py
-
+```
 This step extracts text from the PDFs, splits it into chunks, generates embeddings and builds the vector database.
 
 ### 6. Start the application
-
+```bash
 python app.py
+```
 Open the local URL displayed in the terminal to use the application.
 
 ## Evaluation
@@ -168,7 +145,7 @@ Building a RAG application is not enough to know whether it is working properly.
 
 For this reason, I created a separate evaluation dataset containing 30 questions.
 
-I am evaluating the system using two metrics.
+I evaluated the system using two metrics.
 
 ### 1. Retrieval Hit\@5
 
@@ -178,10 +155,10 @@ The formula used is:
 
 `Hit@5 = (Successful Retrievals / Evaluated Questions) × 100`
 
-Initial results:
+Final results:
 
 | Metric                |      Value |
-| --------------------- | ---------: |
+| ---------------------:| ---------: |
 | Total questions       |         30 |
 | Evaluated questions   |         29 |
 | Successful retrievals |         28 |
@@ -194,7 +171,7 @@ One question was excluded because its relevant source information was not availa
 
 This evaluation checks whether the factual claims in a generated answer are supported by the retrieved document content.
 
-I use an LLM-as-a-judge approach for this task. The evaluator receives the retrieved context and the generated answer, separates the answer into factual claims, and checks whether each claim is supported by the context.
+I used an LLM-as-a-judge approach for this task. The evaluator receives the retrieved context and the generated answer, separates the answer into factual claims, and checks whether each claim is supported by the context.
 
 The formula is:
 
@@ -202,17 +179,15 @@ Faithfulness = (Supported Claims / Total Claims) × 100
 
 |Metric                    |           Result |
 |--------------------------|----------------- |
-|Total question            |             30   |
-|Evaluated question        |             30   |
+|Total questions           |             30   |
+|Evaluated questions       |             30   |
 |Total claims              |             182  | 
 |supported claims          |             155  | 
-|Unsupported claims        |             27   |
-|--------------------------|------------------| 
-| Overall Faithfulness     |           85.16% | 
+|Unsupported claims        |             27   | 
+| Overall Faithfulness     |       **85.16%** | 
 
 The evaluation is implemented in:
 python evaluation/faithfulness.py
-The final faithfulness score and individual question results will be added here after the evaluation is completed.
 
 ## Current Observations
 
@@ -223,7 +198,7 @@ During testing, I noticed a few cases worth investigating:
 - At least one question did not retrieve its expected source document within the top five results.
 - Some questions received an "I don't know" response, which needs further investigation to determine whether the retrieval or answer-generation stage caused it.
 
-These observations will be examined in more detail in the evaluation report.
+These observations are discussed in more detail in the evaluation report.
 
 ## Limitations
 
@@ -245,8 +220,9 @@ Some improvements I would like to explore:
 
 ## Application Preview
 
-![RAG Application Screenshot](screenshots/rag-application1.png)
-![RAG Application Screenshot](screenshots/rag-application2.png)
+![RAG Application Screenshot 1](screenshots/rag-application1.png)
+![RAG Application Screenshot 2](screenshots/rag-application2.png)
+
 ## Author
 
 **Anirudh Sharma**
