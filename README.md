@@ -102,11 +102,7 @@ RAG-Answer-Quality-Lab/
 ## Running the Project Locally
 
 ### 1. Clone the repository
-<<<<<<< HEAD
 ```bash
-=======
-
->>>>>>> 477fd87fa849e53bdb47bc0e470c0b0f53f8ece8
 git clone https://github.com/rudh77669-hue/RAG-Answer-Quality-Lab.git
 cd RAG-Answer-Quality-Lab
 ```
