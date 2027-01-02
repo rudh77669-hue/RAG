@@ -103,8 +103,8 @@ RAG-Answer-Quality-Lab/
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/rudh77669-hue/RAG-Answer-Quality-Lab.git
 cd RAG-Answer-Quality-Lab
+git clone https://github.com/rudh77669-hue/RAG-Answer-Quality-Lab.git
 ```
 ### 2. Create a virtual environment
 ```bash
