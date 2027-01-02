@@ -23,9 +23,9 @@ The RAG Answer Quality Lab was evaluated using 30 questions across 25 PDF docume
 
 **3. API failures and rate limits:** During evaluation, the Groq API returned a rate-limit error because the daily request limit was reached. This interrupted evaluation before all questions could be processed. The evaluation script was improved to save results after each successful question and resume from previously completed questions. This prevented completed evaluation results from being lost.
 
-**4. PDF and data-loading issues:** PDF processing can fail when files are corrupted, password-protected, empty, or contain scanned pages without extractable text. Incorrect file paths or missing documents can also interrupt document loading. These situations require file validation and appropriate error handling.
+**4. Potential PDF and data-loading issues:** PDF processing can fail when files are corrupted, password-protected, empty, or contain scanned pages without extractable text. Incorrect file paths or missing documents can also interrupt document loading. These situations require file validation and appropriate error handling.
 
-**5. Vector database loading failure:** The FAISS vector database depends on the stored index and compatible embedding configuration. Missing index files, incorrect paths, or incompatible embedding models can prevent the vector database from loading correctly.
+**5. Potential vector database loading issues:** The FAISS vector database depends on the stored index and compatible embedding configuration. Missing index files, incorrect paths, or incompatible embedding models can prevent the vector database from loading correctly.
 
 **6. Evaluation and JSON parsing failures:** The faithfulness evaluator expects valid JSON from the language model. Unexpected formatting, incomplete responses, or API errors can cause parsing or evaluation failures. Saving results incrementally and handling exceptions helps reduce the impact.
 
